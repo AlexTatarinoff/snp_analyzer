@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>Топ авторов по макс. лайку за период 2026.12.07-2026.12.07</h2>
+<table class="web-table">
+  <thead><tr><th>likes</th><th>authors_name</th><th>total_votes</th><th>article_url</th><th>channel_name</th></tr></thead>
+  <tbody><tr><td><div class="barcell"><span class="barvalue">37</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#2D3F54;"></div></div></div></td><td class="tagcell">Дмитрий Мамаев</td><td><div class="barcell"><span class="barvalue">38</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#2D3F54;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3687865.html" target="_blank">https://www.sports.ru/football/blogs/3687865.html</a></td><td class="tagcell">football</td></tr><tr><td><div class="barcell"><span class="barvalue">32</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:86.5%; background-color:#36525A;"></div></div></div></td><td class="tagcell">Григорий Звоников</td><td><div class="barcell"><span class="barvalue">33</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:86.8%; background-color:#36525A;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3687850.html" target="_blank">https://www.sports.ru/football/blogs/3687850.html</a></td><td class="tagcell">football</td></tr><tr><td><div class="barcell"><span class="barvalue">18</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:48.6%; background-color:#51876B;"></div></div></div></td><td class="tagcell">Максимилиан Алфимов</td><td><div class="barcell"><span class="barvalue">20</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:52.6%; background-color:#4E8269;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/industry/blogs/3687937.html" target="_blank">https://www.sports.ru/industry/blogs/3687937.html</a></td><td class="tagcell">industry</td></tr><tr><td><div class="barcell"><span class="barvalue">18</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:48.6%; background-color:#51876B;"></div></div></div></td><td class="tagcell">Штрафной Шакила О Нила</td><td><div class="barcell"><span class="barvalue">18</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:47.4%; background-color:#52896B;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3687848.html" target="_blank">https://www.sports.ru/football/blogs/3687848.html</a></td><td class="tagcell">football</td></tr><tr><td><div class="barcell"><span class="barvalue">18</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:48.6%; background-color:#51876B;"></div></div></div></td><td class="tagcell">Кристиан Анисимов</td><td><div class="barcell"><span class="barvalue">18</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:47.4%; background-color:#52896B;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3688081.html" target="_blank">https://www.sports.ru/football/blogs/3688081.html</a></td><td class="tagcell">football</td></tr><tr><td><div class="barcell"><span class="barvalue">14</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:37.8%; background-color:#59976F;"></div></div></div></td><td class="tagcell">Pavel Grigorenko</td><td><div class="barcell"><span class="barvalue">14</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:36.8%; background-color:#599870;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3687859.html" target="_blank">https://www.sports.ru/football/blogs/3687859.html</a></td><td class="tagcell">football</td></tr><tr><td><div class="barcell"><span class="barvalue">13</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:35.1%; background-color:#5A9A71;"></div></div></div></td><td class="tagcell">(неизвестно)</td><td><div class="barcell"><span class="barvalue">13</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:34.2%; background-color:#5B9C71;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3687917.html" target="_blank">https://www.sports.ru/football/blogs/3687917.html</a></td><td class="tagcell">football</td></tr></tbody>
+</table>
+
+
+</body>
+</html>
