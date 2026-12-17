@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>Статьи: топ-10 по полярности за 2026.12.14 - 2026.12.15</h2>
+<table class="web-table">
+  <thead><tr><th>polarity</th><th>title</th><th>channel_name</th><th>article_url</th><th>authors_name</th><th>dislikes_ratio</th><th>votes_total</th></tr></thead>
+  <tbody><tr><td><div class="barcell"><span class="barvalue">1,47</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td><td class="tagcell">Новые откровения Кузнецова: шоу Ротенберга, предложения из Европы, обида на «Трактор»</td><td class="tagcell">hockey</td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3705431.html" target="_blank">https://www.sports.ru/hockey/blogs/3705431.html</a></td><td class="tagcell">Артем Сериков</td><td><div class="barcell"><span class="barvalue">0,32</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td><td><div class="barcell"><span class="barvalue">47</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:35.3%; background-color:#4D4C48;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">1,11</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:75.4%; background-color:#96948B;"></div></div></div></td><td class="tagcell">Почему утонула «Бавария» и выгорел Компани? Колонка Игнашевича</td><td class="tagcell">football</td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3705117.html" target="_blank">https://www.sports.ru/football/blogs/3705117.html</a></td><td class="tagcell">Cергей Игнашевич</td><td><div class="barcell"><span class="barvalue">0,27</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:83.9%; background-color:#A5A399;"></div></div></div></td><td><div class="barcell"><span class="barvalue">56</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:42.1%; background-color:#595853;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">0,90</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:61.6%; background-color:#7D7B74;"></div></div></div></td><td class="tagcell">«У меня много медалей, но не золотых. Это гештальт». Трусова готовит пельмени с Утяшевой</td><td class="tagcell">figure-skating</td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3705098.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3705098.html</a></td><td class="tagcell">Мария Селенкова, Вячеслав Самбур</td><td><div class="barcell"><span class="barvalue">0,23</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:73.0%; background-color:#919087;"></div></div></div></td><td><div class="barcell"><span class="barvalue">73</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:54.9%; background-color:#706F69;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">0,50</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:34.1%; background-color:#4B4A46;"></div></div></div></td><td class="tagcell">У Сафонова классная серия, Батраков развлекался, Хайкин взял титул. Главное о наших легионерах</td><td class="tagcell">football</td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3705258.html" target="_blank">https://www.sports.ru/football/blogs/3705258.html</a></td><td class="tagcell">Григорий Звоников</td><td><div class="barcell"><span class="barvalue">0,15</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:45.9%; background-color:#605F5A;"></div></div></div></td><td><div class="barcell"><span class="barvalue">41</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:30.8%; background-color:#454440;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">0,31</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:21.2%; background-color:#333330;"></div></div></div></td><td class="tagcell">«Нам насрать на вас» с фейерверком из зада – перфоманс года! Перед тем, как влететь 1:4 💩</td><td class="tagcell">football</td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3704959.html" target="_blank">https://www.sports.ru/football/blogs/3704959.html</a></td><td class="tagcell">Ромазaн Самодинов</td><td><div class="barcell"><span class="barvalue">0,10</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:30.3%; background-color:#444340;"></div></div></div></td><td><div class="barcell"><span class="barvalue">31</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:23.3%; background-color:#373734;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">0,29</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:19.6%; background-color:#30302E;"></div></div></div></td><td class="tagcell">Привет, это Костя Тюкавин. Жду ваших вопросов!</td><td class="tagcell">football</td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3704978.html" target="_blank">https://www.sports.ru/football/blogs/3704978.html</a></td><td class="tagcell">Костя Тюкавин</td><td><div class="barcell"><span class="barvalue">0,09</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:28.3%; background-color:#40403C;"></div></div></div></td><td><div class="barcell"><span class="barvalue">133</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">0,26</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:17.9%; background-color:#2D2D2B;"></div></div></div></td><td class="tagcell">И какого черта игроки «МЮ» врезаются друг в друга? Разбор!</td><td class="tagcell">football</td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3705109.html" target="_blank">https://www.sports.ru/football/blogs/3705109.html</a></td><td class="tagcell">Ромазaн Самодинов</td><td><div class="barcell"><span class="barvalue">0,08</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:26.1%; background-color:#3C3C39;"></div></div></div></td><td><div class="barcell"><span class="barvalue">60</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:45.1%; background-color:#5F5E58;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">0,17</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:11.8%; background-color:#222221;"></div></div></div></td><td class="tagcell">У ЦСКА сорвался самый дорогой трансфер в истории. Из-за проблем Вивероса с кровью (или нет?)</td><td class="tagcell">football</td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3705580.html" target="_blank">https://www.sports.ru/football/blogs/3705580.html</a></td><td class="tagcell">Миша Грибанов</td><td><div class="barcell"><span class="barvalue">0,06</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:17.7%; background-color:#2D2D2A;"></div></div></div></td><td><div class="barcell"><span class="barvalue">71</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:53.4%; background-color:#6E6D66;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">0,17</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:11.3%; background-color:#212120;"></div></div></div></td><td class="tagcell">Спортсмен - пример для подражания. Пока не начинает говорить.</td><td class="tagcell">football</td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3705102.html" target="_blank">https://www.sports.ru/football/blogs/3705102.html</a></td><td class="tagcell">Данила Алексеевич_1116765796</td><td><div class="barcell"><span class="barvalue">0,05</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:16.9%; background-color:#2C2B29;"></div></div></div></td><td><div class="barcell"><span class="barvalue">37</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:27.8%; background-color:#3F3F3B;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">0,14</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:9.8%; background-color:#1F1F1D;"></div></div></div></td><td class="tagcell">От Роналду до Суареса: о звёздах  АПЛ, перешедших в Ла Лигу и добившихся успеха</td><td class="tagcell">football</td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3705045.html" target="_blank">https://www.sports.ru/football/blogs/3705045.html</a></td><td class="tagcell">Комментарий о футболе</td><td><div class="barcell"><span class="barvalue">0,05</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:14.9%; background-color:#282826;"></div></div></div></td><td><div class="barcell"><span class="barvalue">21</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:15.8%; background-color:#2A2927;"></div></div></div></td></tr></tbody>
+</table>
+
+
+<div class='undertext'>Показатели:<br>
+<b>polarity</b> - метрика, отражающая неопределённость пользователей в оценке статьи (чем больше, тем уже разрыв между лайками и дизлайками) <br>
+<b>dislikes_ratio</b> - доля дизлайков конкретной статьи<br>
+<br>Выборка:<br>Учитываются статьи, получившие больше медианного значения голосов, но не менее 20-и.
+        </div>
+
+</body>
+</html>
