@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>ТОП-10 авторов по доле дизлайков за 2026.12.14-2026.12.15</h2>
+<table class="web-table">
+  <thead><tr><th>authors_id</th><th>author_name</th><th>dislikes_ratio</th><th>percent_above_average</th></tr></thead>
+  <tbody><tr><td class="tagcell">1116348518</td><td class="tagcell">Ромазaн Самодинов</td><td><div class="barcell"><span class="barvalue">0,09</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td><div class="barcell"><span class="barvalue">200</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td></tr><tr><td class="tagcell">3008875</td><td class="tagcell">ААГ</td><td><div class="barcell"><span class="barvalue">0,00</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.0%; background-color:#D6EAF8;"></div></div></div></td><td><div class="barcell"><span class="barvalue">-100</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.0%; background-color:#D6EAF8;"></div></div></div></td></tr><tr><td class="tagcell">1088193265</td><td class="tagcell">Дуанель</td><td><div class="barcell"><span class="barvalue">0,00</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.0%; background-color:#D6EAF8;"></div></div></div></td><td><div class="barcell"><span class="barvalue">-100</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.0%; background-color:#D6EAF8;"></div></div></div></td></tr></tbody>
+</table>
+<br>
+<img src="chart_aut_dis_ratio(2026.12.14-2026.12.15)_h07m47.png" width="55%" height="55%">
+
+<div class='undertext'>Показатели:<br>
+<b>dislikes_ratio</b> - доля дизлайков; например, 0.7 - 7 из 10 голосов в текстах автора - дизлайки<br>
+<b>percent_above_average</b> - на сколько % показатель превышает сред. долю дизлайков; например, на 200% - это больше в 3 раза<br>
+<br>Выборка:<br>люди, написавшие за указанный период столько же (или больше) статей, сколько 95% авторов, но не меньше одной. Учитываются статьи, получившие больше медианного значения голосов.
+    </div>
+
+</body>
+</html>
