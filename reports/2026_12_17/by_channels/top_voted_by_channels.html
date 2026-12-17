@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h1>Статьи-лидеры по количеству голосов в разрезе каналов за период 2026.12.14-2026.12.15</h1>
+
+<h2>Топ-5 статей на канале football</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Привет, это Костя Тюкавин. Жду ваших вопросов!</td><td><div class="barcell"><span class="barvalue">133</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#2D3F54;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3704978.html" target="_blank">https://www.sports.ru/football/blogs/3704978.html</a></td><td class="tagcell">Костя Тюкавин</td></tr><tr><td class="tagcell">У ЦСКА сорвался самый дорогой трансфер в истории. Из-за проблем Вивероса с кровью (или нет?)</td><td><div class="barcell"><span class="barvalue">71</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:53.4%; background-color:#4E8169;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3705580.html" target="_blank">https://www.sports.ru/football/blogs/3705580.html</a></td><td class="tagcell">Миша Грибанов</td></tr><tr><td class="tagcell">Газета «Дерби Каунти» сплотила весь город и привела команду к чемпионству. Как?</td><td><div class="barcell"><span class="barvalue">65</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:48.9%; background-color:#51876A;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3705582.html" target="_blank">https://www.sports.ru/football/blogs/3705582.html</a></td><td class="tagcell">Bougard</td></tr><tr><td class="tagcell">И какого черта игроки «МЮ» врезаются друг в друга? Разбор!</td><td><div class="barcell"><span class="barvalue">60</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:45.1%; background-color:#538C6C;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3705109.html" target="_blank">https://www.sports.ru/football/blogs/3705109.html</a></td><td class="tagcell">Ромазaн Самодинов</td></tr><tr><td class="tagcell">Разбираем, как в 90-е в провинции мог появиться суперклуб, на примере Алании</td><td><div class="barcell"><span class="barvalue">57</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:42.9%; background-color:#55906D;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3704955.html" target="_blank">https://www.sports.ru/football/blogs/3704955.html</a></td><td class="tagcell">Rudizher</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале hockey</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Новые откровения Кузнецова: шоу Ротенберга, предложения из Европы, обида на «Трактор»</td><td><div class="barcell"><span class="barvalue">47</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3705431.html" target="_blank">https://www.sports.ru/hockey/blogs/3705431.html</a></td><td class="tagcell">Артем Сериков</td></tr><tr><td class="tagcell">Лучшие формы клубов НХЛ. Запад</td><td><div class="barcell"><span class="barvalue">46</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:97.9%; background-color:#1E5FAD;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3705051.html" target="_blank">https://www.sports.ru/hockey/blogs/3705051.html</a></td><td class="tagcell">Сын Тётушки Мэй</td></tr><tr><td class="tagcell">Аналитический обзор КХЛ: первая половина регулярного сезона</td><td><div class="barcell"><span class="barvalue">27</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:57.4%; background-color:#6A98CC;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3705562.html" target="_blank">https://www.sports.ru/hockey/blogs/3705562.html</a></td><td class="tagcell">Тимофеев Иван</td></tr><tr><td class="tagcell">Райан Ши — лучший оборонительный защитник НХЛ прямо сейчас?</td><td><div class="barcell"><span class="barvalue">23</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:48.9%; background-color:#7AA5D2;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3705557.html" target="_blank">https://www.sports.ru/hockey/blogs/3705557.html</a></td><td class="tagcell">dorofeyev</td></tr><tr><td class="tagcell">Кого «Детройт» обменяет, а кого оставит? Мои первые прогнозы</td><td><div class="barcell"><span class="barvalue">22</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:46.8%; background-color:#7EA8D4;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3705709.html" target="_blank">https://www.sports.ru/hockey/blogs/3705709.html</a></td><td class="tagcell">VP53</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале figure-skating</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">«У меня много медалей, но не золотых. Это гештальт». Трусова готовит пельмени с Утяшевой</td><td><div class="barcell"><span class="barvalue">73</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#A60321;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3705098.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3705098.html</a></td><td class="tagcell">Мария Селенкова, Вячеслав Самбур</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале poker</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Снуп Догг обыграл Фила Айви с рукой 7-2 и стал амбассадором WPT</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#383621;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/poker/blogs/3705567.html" target="_blank">https://www.sports.ru/poker/blogs/3705567.html</a></td><td class="tagcell">VovaPetrovich765123</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале automoto</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Какое решение станет главным для Ferrari после ухода Вассёра</td><td><div class="barcell"><span class="barvalue">6</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/automoto/blogs/3705193.html" target="_blank">https://www.sports.ru/automoto/blogs/3705193.html</a></td><td class="tagcell">Александр Шутов_</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале handball</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Две недели назад Россия выиграла турнир в Евросоюзе. Теперь российский гандбол может остаться без ЧМ, Евро и Олимпиады</td><td><div class="barcell"><span class="barvalue">9</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#2A0048;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/handball/blogs/3705243.html" target="_blank">https://www.sports.ru/handball/blogs/3705243.html</a></td><td class="tagcell">sonyaashh</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале advertisement</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Московский Политех объединил ведущих учёных и молодых исследователей для обсуждения будущего российской экономики</td><td><div class="barcell"><span class="barvalue">6</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/advertisement/blogs/3705192.html" target="_blank">https://www.sports.ru/advertisement/blogs/3705192.html</a></td><td class="tagcell">Smirnova.julia.school1</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале futsal</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Александр Савенков [руководитель МФК «Металлург»] Как маленький город строит большой футзал?</td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#2D3F54;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/futsal/blogs/3705101.html" target="_blank">https://www.sports.ru/futsal/blogs/3705101.html</a></td><td class="tagcell">Виталий Лещенко_1117266404</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале boxing</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Боксер Alania Athletic Батраз Мильдзихов проведет бой с представителем Узбекистана в Бишкеке</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/boxing/blogs/3704958.html" target="_blank">https://www.sports.ru/boxing/blogs/3704958.html</a></td><td class="tagcell">Марат Хозиев</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале betting</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Анонс игры Брентфорд — Ньюкасл Юнайтед 19.12.26</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#A60321;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/betting/blogs/3704956.html" target="_blank">https://www.sports.ru/betting/blogs/3704956.html</a></td><td class="tagcell">pavelsentimentov</td></tr></tbody>
+</table>
+
+
+
+</body>
+</html>
