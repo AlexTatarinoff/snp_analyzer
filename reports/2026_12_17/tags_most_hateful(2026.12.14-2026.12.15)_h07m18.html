@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #84949f; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>Топ тэгов по доле дизлайков за 2026.12.14 - 2026.12.15</h2>
+<table class="web-table">
+  <thead><tr><th>tag_name</th><th>dislikes_pct</th><th>art_count</th><th>votes_mean</th><th>likes_mean</th><th>polarity_mean</th><th>authors_num</th></tr></thead>
+  <tbody><tr><td class="tagcell">Бундеслига Германия</td><td><div class="barcell"><span class="barvalue">16,50</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:100.0%; background-color:#A60321;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:36.4%; background-color:#C66A58;"></div></div></div></td><td><div class="barcell"><span class="barvalue">20</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:29.0%; background-color:#CA765E;"></div></div></div></td><td><div class="barcell"><span class="barvalue">15</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:23.1%; background-color:#CD8063;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,65</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:100.0%; background-color:#A60321;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:36.4%; background-color:#C66A58;"></div></div></div></td></tr><tr><td class="tagcell">Серия А Италия</td><td><div class="barcell"><span class="barvalue">9,80</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:59.4%; background-color:#BB4544;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:36.4%; background-color:#C66A58;"></div></div></div></td><td><div class="barcell"><span class="barvalue">8</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:11.6%; background-color:#D3926D;"></div></div></div></td><td><div class="barcell"><span class="barvalue">8</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:12.3%; background-color:#D3916C;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,37</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:57.3%; background-color:#BC4846;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:36.4%; background-color:#C66A58;"></div></div></div></td></tr><tr><td class="tagcell">Ла Лига</td><td><div class="barcell"><span class="barvalue">8,80</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:53.3%; background-color:#BE4F49;"></div></div></div></td><td><div class="barcell"><span class="barvalue">5</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:45.5%; background-color:#C25B50;"></div></div></div></td><td><div class="barcell"><span class="barvalue">10</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:14.5%; background-color:#D28E6B;"></div></div></div></td><td><div class="barcell"><span class="barvalue">9</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:13.8%; background-color:#D28F6B;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,33</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:50.3%; background-color:#BF544C;"></div></div></div></td><td><div class="barcell"><span class="barvalue">5</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:45.5%; background-color:#C25B50;"></div></div></div></td></tr><tr><td class="tagcell">Ливерпуль</td><td><div class="barcell"><span class="barvalue">7,20</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:43.6%; background-color:#C35E51;"></div></div></div></td><td><div class="barcell"><span class="barvalue">5</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:45.5%; background-color:#C25B50;"></div></div></div></td><td><div class="barcell"><span class="barvalue">18</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:26.1%; background-color:#CC7B61;"></div></div></div></td><td><div class="barcell"><span class="barvalue">17</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:26.2%; background-color:#CC7B61;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,24</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:37.1%; background-color:#C66957;"></div></div></div></td><td><div class="barcell"><span class="barvalue">5</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:45.5%; background-color:#C25B50;"></div></div></div></td></tr><tr><td class="tagcell">Премьер-лига Англия</td><td><div class="barcell"><span class="barvalue">6,90</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:41.8%; background-color:#C46153;"></div></div></div></td><td><div class="barcell"><span class="barvalue">11</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:100.0%; background-color:#A60321;"></div></div></div></td><td><div class="barcell"><span class="barvalue">23</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:33.3%; background-color:#C86F5A;"></div></div></div></td><td><div class="barcell"><span class="barvalue">22</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:33.8%; background-color:#C86E5A;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,24</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:37.5%; background-color:#C66857;"></div></div></div></td><td><div class="barcell"><span class="barvalue">11</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:100.0%; background-color:#A60321;"></div></div></div></td></tr><tr><td class="tagcell">Манчестер Юнайтед</td><td><div class="barcell"><span class="barvalue">6,60</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:40.0%; background-color:#C56455;"></div></div></div></td><td><div class="barcell"><span class="barvalue">6</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:54.5%; background-color:#BD4D48;"></div></div></div></td><td><div class="barcell"><span class="barvalue">26</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:37.7%; background-color:#C66857;"></div></div></div></td><td><div class="barcell"><span class="barvalue">25</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:38.5%; background-color:#C56756;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,24</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:37.5%; background-color:#C66857;"></div></div></div></td><td><div class="barcell"><span class="barvalue">6</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:54.5%; background-color:#BD4D48;"></div></div></div></td></tr><tr><td class="tagcell">Спартак</td><td><div class="barcell"><span class="barvalue">5,80</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:35.2%; background-color:#C76C59;"></div></div></div></td><td><div class="barcell"><span class="barvalue">6</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:54.5%; background-color:#BD4D48;"></div></div></div></td><td><div class="barcell"><span class="barvalue">20</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:29.0%; background-color:#CA765E;"></div></div></div></td><td><div class="barcell"><span class="barvalue">19</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:29.2%; background-color:#CA765E;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,21</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:32.5%; background-color:#C8705B;"></div></div></div></td><td><div class="barcell"><span class="barvalue">5</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:45.5%; background-color:#C25B50;"></div></div></div></td></tr><tr><td class="tagcell">КХЛ</td><td><div class="barcell"><span class="barvalue">5,30</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:32.1%; background-color:#C9715B;"></div></div></div></td><td><div class="barcell"><span class="barvalue">6</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:54.5%; background-color:#BD4D48;"></div></div></div></td><td><div class="barcell"><span class="barvalue">18</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:26.1%; background-color:#CC7B61;"></div></div></div></td><td><div class="barcell"><span class="barvalue">15</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:23.1%; background-color:#CD8063;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,24</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:37.7%; background-color:#C66857;"></div></div></div></td><td><div class="barcell"><span class="barvalue">6</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:54.5%; background-color:#BD4D48;"></div></div></div></td></tr><tr><td class="tagcell">ЦСКА</td><td><div class="barcell"><span class="barvalue">4,50</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:27.3%; background-color:#CB7960;"></div></div></div></td><td><div class="barcell"><span class="barvalue">10</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:90.9%; background-color:#AB1229;"></div></div></div></td><td><div class="barcell"><span class="barvalue">14</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:20.3%; background-color:#CF8466;"></div></div></div></td><td><div class="barcell"><span class="barvalue">14</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:21.5%; background-color:#CE8264;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,15</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:23.2%; background-color:#CD7F63;"></div></div></div></td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:27.3%; background-color:#CB7960;"></div></div></div></td></tr><tr><td class="tagcell">Альфа-Банк РПЛ</td><td><div class="barcell"><span class="barvalue">4,10</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:24.8%; background-color:#CC7D62;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:36.4%; background-color:#C66A58;"></div></div></div></td><td><div class="barcell"><span class="barvalue">69</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:100.0%; background-color:#A60321;"></div></div></div></td><td><div class="barcell"><span class="barvalue">65</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:100.0%; background-color:#A60321;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,13</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:19.7%; background-color:#CF8566;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:36.4%; background-color:#C66A58;"></div></div></div></td></tr></tbody>
+</table>
+
+
+<div class='undertext'>Показатели:<br>
+<b>dislikes_pct</b> - средний процент дизлайков для статей с данным тэгом<br>
+<b>art_count</b> - количество статей с данным тэгом из выборки<br>
+<b>likes_mean</b> - среднее <i>абсолютное</i> количество лайков<br>
+<b>authors_num</b> - количество авторов, использовавших данный тэг в статьях из выборки.<br>
+<br>Выборка:<br>статьи, получившие за указанный период столько же (или больше) голосов, сколько получили 95% статей, но не меньше 3.
+<br>Считаются тэги, которые упоминаются как минимум в 4 таких статьях.
+    </div>
+
+</body>
+</html>
