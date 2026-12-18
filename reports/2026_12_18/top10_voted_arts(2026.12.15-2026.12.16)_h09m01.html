@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>ТОП-10 статей с наибольшим количеством голосов за период 2026.12.15-2026.12.16</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>channel_name</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Меня бесит ISU, который не защитил звезд фигурки из России</td><td class="tagcell">figure-skating</td><td><div class="barcell"><span class="barvalue">116</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3706700.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3706700.html</a></td><td class="tagcell">Вячеслав Самбур</td></tr><tr><td class="tagcell">Видели, как Ротенберг лупил кувалдой по шине в раздевалке? Вот откуда такая традиция</td><td class="tagcell">hockey</td><td><div class="barcell"><span class="barvalue">106</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:91.4%; background-color:#2A68B2;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3706937.html" target="_blank">https://www.sports.ru/hockey/blogs/3706937.html</a></td><td class="tagcell">Александр Плеханов</td></tr><tr><td class="tagcell">Энтони Дэвиса сватают к Леброну в «Филадельфию». Это реально?</td><td class="tagcell">basketball</td><td><div class="barcell"><span class="barvalue">78</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:67.2%; background-color:#588BC4;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/basketball/blogs/3707031.html" target="_blank">https://www.sports.ru/basketball/blogs/3707031.html</a></td><td class="tagcell">Алексей Серяков</td></tr><tr><td class="tagcell">Дёмин – босс концовки: отдал победный пас, хотя даже не видел партнера</td><td class="tagcell">basketball</td><td><div class="barcell"><span class="barvalue">67</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:57.8%; background-color:#6998CC;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/basketball/blogs/3706762.html" target="_blank">https://www.sports.ru/basketball/blogs/3706762.html</a></td><td class="tagcell">Алексей Норман</td></tr><tr><td class="tagcell">Такого вторжения политиков в спорт еще не было. 3 вопроса после санкций ЕС</td><td class="tagcell">others</td><td><div class="barcell"><span class="barvalue">65</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:56.0%; background-color:#6D9ACD;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/others/blogs/3706695.html" target="_blank">https://www.sports.ru/others/blogs/3706695.html</a></td><td class="tagcell">Наталья Марьянчик</td></tr><tr><td class="tagcell">Павлюченко – 45! Вспоминаем 10 его самых красивых голов за «Тоттенхэм»</td><td class="tagcell">football</td><td><div class="barcell"><span class="barvalue">61</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:52.6%; background-color:#739FD0;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3706742.html" target="_blank">https://www.sports.ru/football/blogs/3706742.html</a></td><td class="tagcell">Николай Федотов</td></tr><tr><td class="tagcell">Мичков припомнил Маршанду слова про «худшего партнера»: гол, пас и перепалка с канадцем</td><td class="tagcell">hockey</td><td><div class="barcell"><span class="barvalue">42</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:36.2%; background-color:#92B7DC;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3706592.html" target="_blank">https://www.sports.ru/hockey/blogs/3706592.html</a></td><td class="tagcell">Антон Руднев</td></tr><tr><td class="tagcell">Клубный адрес сборной: откуда вызвали сборную Бразилии-2002</td><td class="tagcell">football</td><td><div class="barcell"><span class="barvalue">38</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:32.8%; background-color:#98BBDF;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3706876.html" target="_blank">https://www.sports.ru/football/blogs/3706876.html</a></td><td class="tagcell">Дмитрий Мамаев</td></tr><tr><td class="tagcell">На МЧМ-2027 все-таки сыграет русский – но за Канаду! Его могут выбрать в топ-10 драфта</td><td class="tagcell">hockey</td><td><div class="barcell"><span class="barvalue">36</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:31.0%; background-color:#9CBEE0;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3706714.html" target="_blank">https://www.sports.ru/hockey/blogs/3706714.html</a></td><td class="tagcell">Иван Павлов</td></tr><tr><td class="tagcell">Нового чемпиона «Ф-1» уже отменяют. Что случилось?</td><td class="tagcell">automoto</td><td><div class="barcell"><span class="barvalue">34</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:29.3%; background-color:#9FC0E1;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/automoto/blogs/3706893.html" target="_blank">https://www.sports.ru/automoto/blogs/3706893.html</a></td><td class="tagcell">Дмитрий Федотов</td></tr></tbody>
+</table>
+
+
+</body>
+</html>

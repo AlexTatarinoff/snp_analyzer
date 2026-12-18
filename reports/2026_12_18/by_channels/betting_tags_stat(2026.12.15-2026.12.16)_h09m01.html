@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>Основные статы по тэгам на канале betting</h2>
+<table class="web-table">
+  <thead><tr><th>tag_name</th><th>art_count</th><th>votes_mean</th><th>likes_mean</th><th>dislikes_pct</th><th>polarity_mean</th><th>words_mean</th><th>imgs_mean</th><th>authors_num</th><th>tag_url</th></tr></thead>
+  <tbody><tr><td class="tagcell">Ставки на спорт</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td><div class="barcell"><span class="barvalue">8</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:88.9%; background-color:#C9C4C0;"></div></div></div></td><td><div class="barcell"><span class="barvalue">7</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:77.8%; background-color:#B5ACB1;"></div></div></div></td><td><div class="barcell"><span class="barvalue">3,70</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:33.3%; background-color:#664A75;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,12</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:33.3%; background-color:#664A75;"></div></div></div></td><td><div class="barcell"><span class="barvalue">460</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:74.1%; background-color:#AFA4AC;"></div></div></div></td><td><span class="nanvalue">NaN</span></td><td><div class="barcell"><span class="barvalue">2</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/betting/" target="_blank">https://www.sports.ru/betting/</a></td></tr><tr><td class="tagcell">Ставки на баскетбол</td><td><div class="barcell"><span class="barvalue">2</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:66.7%; background-color:#A193A2;"></div></div></div></td><td><div class="barcell"><span class="barvalue">9</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td><div class="barcell"><span class="barvalue">8</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:88.9%; background-color:#C9C4C0;"></div></div></div></td><td><div class="barcell"><span class="barvalue">5,60</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:50.5%; background-color:#846F8C;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,18</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:50.0%; background-color:#846E8C;"></div></div></div></td><td><div class="barcell"><span class="barvalue">379</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:61.0%; background-color:#97879A;"></div></div></div></td><td><span class="nanvalue">NaN</span></td><td><div class="barcell"><span class="barvalue">2</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/betting/basketball/" target="_blank">https://www.sports.ru/betting/basketball/</a></td></tr><tr><td class="tagcell">Ставки на сегодня</td><td><div class="barcell"><span class="barvalue">2</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:66.7%; background-color:#A193A2;"></div></div></div></td><td><div class="barcell"><span class="barvalue">9</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td><div class="barcell"><span class="barvalue">8</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:88.9%; background-color:#C9C4C0;"></div></div></div></td><td><div class="barcell"><span class="barvalue">5,60</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:50.5%; background-color:#846F8C;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,18</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:50.0%; background-color:#846E8C;"></div></div></div></td><td><div class="barcell"><span class="barvalue">379</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:61.0%; background-color:#97879A;"></div></div></div></td><td><span class="nanvalue">NaN</span></td><td><div class="barcell"><span class="barvalue">2</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/tags/161077088/" target="_blank">https://www.sports.ru/tags/161077088/</a></td></tr><tr><td class="tagcell">Прогнозы на спорт</td><td><div class="barcell"><span class="barvalue">2</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:66.7%; background-color:#A193A2;"></div></div></div></td><td><div class="barcell"><span class="barvalue">7</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:77.8%; background-color:#B5ACB1;"></div></div></div></td><td><div class="barcell"><span class="barvalue">7</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:77.8%; background-color:#B5ACB1;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,00</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:0.0%; background-color:#2A0048;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,00</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:0.0%; background-color:#2A0048;"></div></div></div></td><td><div class="barcell"><span class="barvalue">608</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:97.9%; background-color:#D9D8CC;"></div></div></div></td><td><span class="nanvalue">NaN</span></td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:50.0%; background-color:#846E8C;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/predictions/" target="_blank">https://www.sports.ru/predictions/</a></td></tr><tr><td class="tagcell">Евролига</td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:33.3%; background-color:#664A75;"></div></div></div></td><td><div class="barcell"><span class="barvalue">9</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td><div class="barcell"><span class="barvalue">9</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,00</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:0.0%; background-color:#2A0048;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,00</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:0.0%; background-color:#2A0048;"></div></div></div></td><td><div class="barcell"><span class="barvalue">596</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:96.0%; background-color:#D6D4CA;"></div></div></div></td><td><span class="nanvalue">NaN</span></td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:50.0%; background-color:#846E8C;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/basketball/tournament/euroleague/" target="_blank">https://www.sports.ru/basketball/tournament/euroleague/</a></td></tr><tr><td class="tagcell">Ставки на футбол</td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:33.3%; background-color:#664A75;"></div></div></div></td><td><div class="barcell"><span class="barvalue">9</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td><div class="barcell"><span class="barvalue">8</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:88.9%; background-color:#C9C4C0;"></div></div></div></td><td><div class="barcell"><span class="barvalue">11,10</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,36</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td><div class="barcell"><span class="barvalue">162</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:26.1%; background-color:#593A6B;"></div></div></div></td><td><span class="nanvalue">NaN</span></td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:50.0%; background-color:#846E8C;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/betting/football/" target="_blank">https://www.sports.ru/betting/football/</a></td></tr><tr><td class="tagcell">Ставки на хоккей</td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:33.3%; background-color:#664A75;"></div></div></div></td><td><div class="barcell"><span class="barvalue">9</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td><div class="barcell"><span class="barvalue">8</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:88.9%; background-color:#C9C4C0;"></div></div></div></td><td><div class="barcell"><span class="barvalue">11,10</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,36</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td><div class="barcell"><span class="barvalue">162</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:26.1%; background-color:#593A6B;"></div></div></div></td><td><span class="nanvalue">NaN</span></td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:50.0%; background-color:#846E8C;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/betting/hockey/" target="_blank">https://www.sports.ru/betting/hockey/</a></td></tr><tr><td class="tagcell">NCAA</td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:33.3%; background-color:#664A75;"></div></div></div></td><td><div class="barcell"><span class="barvalue">5</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:55.6%; background-color:#8D7B93;"></div></div></div></td><td><div class="barcell"><span class="barvalue">5</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:55.6%; background-color:#8D7B93;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,00</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:0.0%; background-color:#2A0048;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,00</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:0.0%; background-color:#2A0048;"></div></div></div></td><td><div class="barcell"><span class="barvalue">621</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td><span class="nanvalue">NaN</span></td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:120px;"><div class="barfill" style="width:50.0%; background-color:#846E8C;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/basketball/tournament/ncaa/" target="_blank">https://www.sports.ru/basketball/tournament/ncaa/</a></td></tr></tbody>
+</table>
+
+
+</body>
+</html>

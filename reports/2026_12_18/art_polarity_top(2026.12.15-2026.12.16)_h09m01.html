@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>Статьи: топ-10 по полярности за 2026.12.15 - 2026.12.16</h2>
+<table class="web-table">
+  <thead><tr><th>polarity</th><th>title</th><th>channel_name</th><th>article_url</th><th>authors_name</th><th>dislikes_ratio</th><th>votes_total</th></tr></thead>
+  <tbody><tr><td><div class="barcell"><span class="barvalue">1,28</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td><td class="tagcell">Нового чемпиона «Ф-1» уже отменяют. Что случилось?</td><td class="tagcell">automoto</td><td class="tagcell"><a href="https://www.sports.ru/automoto/blogs/3706893.html" target="_blank">https://www.sports.ru/automoto/blogs/3706893.html</a></td><td class="tagcell">Дмитрий Федотов</td><td><div class="barcell"><span class="barvalue">0,29</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td><td><div class="barcell"><span class="barvalue">34</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:29.3%; background-color:#42413E;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">1,27</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:99.0%; background-color:#C0BEB2;"></div></div></div></td><td class="tagcell">Такого вторжения политиков в спорт еще не было. 3 вопроса после санкций ЕС</td><td class="tagcell">others</td><td class="tagcell"><a href="https://www.sports.ru/others/blogs/3706695.html" target="_blank">https://www.sports.ru/others/blogs/3706695.html</a></td><td class="tagcell">Наталья Марьянчик</td><td><div class="barcell"><span class="barvalue">0,29</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:99.4%; background-color:#C1BFB3;"></div></div></div></td><td><div class="barcell"><span class="barvalue">65</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:56.0%; background-color:#72716B;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">1,05</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:82.1%; background-color:#A2A096;"></div></div></div></td><td class="tagcell">Меня бесит ISU, который не защитил звезд фигурки из России</td><td class="tagcell">figure-skating</td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3706700.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3706700.html</a></td><td class="tagcell">Вячеслав Самбур</td><td><div class="barcell"><span class="barvalue">0,26</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:87.9%; background-color:#ACAAA0;"></div></div></div></td><td><div class="barcell"><span class="barvalue">116</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">0,57</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:44.9%; background-color:#5E5D58;"></div></div></div></td><td class="tagcell">Дёмин – босс концовки: отдал победный пас, хотя даже не видел партнера</td><td class="tagcell">basketball</td><td class="tagcell"><a href="https://www.sports.ru/basketball/blogs/3706762.html" target="_blank">https://www.sports.ru/basketball/blogs/3706762.html</a></td><td class="tagcell">Алексей Норман</td><td><div class="barcell"><span class="barvalue">0,16</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:55.8%; background-color:#72716A;"></div></div></div></td><td><div class="barcell"><span class="barvalue">67</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:57.8%; background-color:#76746D;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">0,45</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:35.0%; background-color:#4C4C47;"></div></div></div></td><td class="tagcell">😭 «Спартак» продлил Максименко и получил тысячи плачущих эмодзи. Пришлось их отключить</td><td class="tagcell">football</td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3707029.html" target="_blank">https://www.sports.ru/football/blogs/3707029.html</a></td><td class="tagcell">Спортс</td><td><div class="barcell"><span class="barvalue">0,13</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:45.3%; background-color:#5F5E59;"></div></div></div></td><td><div class="barcell"><span class="barvalue">30</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:25.9%; background-color:#3C3B38;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">0,40</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:31.3%; background-color:#464541;"></div></div></div></td><td class="tagcell">ЦСКА дает 32 млн за форварда сборной Аргентины? Он шлифовал мебель и набрал 10 кг на спецдиете</td><td class="tagcell">football</td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3706899.html" target="_blank">https://www.sports.ru/football/blogs/3706899.html</a></td><td class="tagcell">Бoгдaн Бaёв</td><td><div class="barcell"><span class="barvalue">0,12</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:41.2%; background-color:#585752;"></div></div></div></td><td><div class="barcell"><span class="barvalue">33</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:28.4%; background-color:#40403D;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">0,36</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:28.3%; background-color:#40403C;"></div></div></div></td><td class="tagcell">На МЧМ-2027 все-таки сыграет русский – но за Канаду! Его могут выбрать в топ-10 драфта</td><td class="tagcell">hockey</td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3706714.html" target="_blank">https://www.sports.ru/hockey/blogs/3706714.html</a></td><td class="tagcell">Иван Павлов</td><td><div class="barcell"><span class="barvalue">0,11</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:37.8%; background-color:#51514C;"></div></div></div></td><td><div class="barcell"><span class="barvalue">36</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:31.0%; background-color:#454541;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">0,30</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:23.8%; background-color:#383835;"></div></div></div></td><td class="tagcell">Мичков припомнил Маршанду слова про «худшего партнера»: гол, пас и перепалка с канадцем</td><td class="tagcell">hockey</td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3706592.html" target="_blank">https://www.sports.ru/hockey/blogs/3706592.html</a></td><td class="tagcell">Антон Руднев</td><td><div class="barcell"><span class="barvalue">0,10</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:32.4%; background-color:#484743;"></div></div></div></td><td><div class="barcell"><span class="barvalue">42</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:36.2%; background-color:#4F4E49;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">0,28</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:21.5%; background-color:#343431;"></div></div></div></td><td class="tagcell">Король без свиты. Даже Панарин не спасает «Лос-Анджелес» от массы проблем</td><td class="tagcell">hockey</td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3706874.html" target="_blank">https://www.sports.ru/hockey/blogs/3706874.html</a></td><td class="tagcell">LEON_</td><td><div class="barcell"><span class="barvalue">0,09</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:29.6%; background-color:#43423E;"></div></div></div></td><td><div class="barcell"><span class="barvalue">23</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:19.8%; background-color:#31302E;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">0,12</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:9.0%; background-color:#1D1D1C;"></div></div></div></td><td class="tagcell">Сэм Смит. «Правила Джордана. Внутренняя история Майкла Джордана и «Чикаго Буллз»» Февраль 1991 года, часть 2</td><td class="tagcell">basketball</td><td class="tagcell"><a href="https://www.sports.ru/basketball/blogs/3706505.html" target="_blank">https://www.sports.ru/basketball/blogs/3706505.html</a></td><td class="tagcell">Антон Перепелкин</td><td><div class="barcell"><span class="barvalue">0,04</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:13.1%; background-color:#252423;"></div></div></div></td><td><div class="barcell"><span class="barvalue">26</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:22.4%; background-color:#363532;"></div></div></div></td></tr></tbody>
+</table>
+
+
+<div class='undertext'>Показатели:<br>
+<b>polarity</b> - метрика, отражающая неопределённость пользователей в оценке статьи (чем больше, тем уже разрыв между лайками и дизлайками) <br>
+<b>dislikes_ratio</b> - доля дизлайков конкретной статьи<br>
+<br>Выборка:<br>Учитываются статьи, получившие больше медианного значения голосов, но не менее 20-и.
+        </div>
+
+</body>
+</html>
