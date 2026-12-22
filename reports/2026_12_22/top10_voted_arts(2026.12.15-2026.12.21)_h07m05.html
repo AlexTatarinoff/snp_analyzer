@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>ТОП-10 статей с наибольшим количеством голосов за период 2026.12.15-2026.12.21</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>channel_name</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">«Фанаты сломали карьеру. Думал, все». Александр Григорян – интервью</td><td class="tagcell">football</td><td><div class="barcell"><span class="barvalue">462</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3709228.html" target="_blank">https://www.sports.ru/football/blogs/3709228.html</a></td><td class="tagcell">Артем Терентьев</td></tr><tr><td class="tagcell">Ради чего это все? Санкции ЕС доламывают спорт</td><td class="tagcell">figure-skating</td><td><div class="barcell"><span class="barvalue">329</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:71.2%; background-color:#5085C1;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3711198.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3711198.html</a></td><td class="tagcell">Алексей Авдохин</td></tr><tr><td class="tagcell">Трусова и Мирра – героини года. Объясняет Отар Кушанашвили</td><td class="tagcell">figure-skating</td><td><div class="barcell"><span class="barvalue">252</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:54.5%; background-color:#6F9DCE;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3710929.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3710929.html</a></td><td class="tagcell">Отар Кушанашвили</td></tr><tr><td class="tagcell">20 лучших игроков РПЛ</td><td class="tagcell">football</td><td><div class="barcell"><span class="barvalue">242</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:52.4%; background-color:#74A0D0;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3709525.html" target="_blank">https://www.sports.ru/football/blogs/3709525.html</a></td><td class="tagcell">Илья Васильев, Андрей  Савин</td></tr><tr><td class="tagcell">НБА пошла в атаку: еще один клуб хитрил с зарплатами и получил мощный подзатыльник</td><td class="tagcell">basketball</td><td><div class="barcell"><span class="barvalue">238</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:51.5%; background-color:#75A1D0;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/basketball/blogs/3717608.html" target="_blank">https://www.sports.ru/basketball/blogs/3717608.html</a></td><td class="tagcell">Роман Сприкут</td></tr><tr><td class="tagcell">Обращение Трусовой к тем, кто блокирует Россию – один из сильнейших эпизодов финала Гран-при</td><td class="tagcell">figure-skating</td><td><div class="barcell"><span class="barvalue">229</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:49.6%; background-color:#79A4D2;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3704845.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3704845.html</a></td><td class="tagcell">Полина Крутихина</td></tr><tr><td class="tagcell">Антисборная «Спартака» за 25 лет: одни легенды!</td><td class="tagcell">football</td><td><div class="barcell"><span class="barvalue">226</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:48.9%; background-color:#7AA5D2;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3708872.html" target="_blank">https://www.sports.ru/football/blogs/3708872.html</a></td><td class="tagcell">Глеб Чернявский</td></tr><tr><td class="tagcell">У Трусовой первая большая победа! А-А-А-А!</td><td class="tagcell">figure-skating</td><td><div class="barcell"><span class="barvalue">179</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:38.7%; background-color:#8DB3DA;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3716235.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3716235.html</a></td><td class="tagcell">Мария Селенкова</td></tr><tr><td class="tagcell">Санкции ЕС заработали: наши ватерполистки не доиграли турнир в Португалии. Это только начало</td><td class="tagcell">aquatics</td><td><div class="barcell"><span class="barvalue">179</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:38.7%; background-color:#8DB3DA;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/aquatics/blogs/3713387.html" target="_blank">https://www.sports.ru/aquatics/blogs/3713387.html</a></td><td class="tagcell">Владимир Иванов</td></tr><tr><td class="tagcell">Чьи болельщики пьют больше всех? Самая суровая гонка АПЛ</td><td class="tagcell">football</td><td><div class="barcell"><span class="barvalue">176</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:38.1%; background-color:#8EB4DB;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3705706.html" target="_blank">https://www.sports.ru/football/blogs/3705706.html</a></td><td class="tagcell">Английский_пациент</td></tr></tbody>
+</table>
+
+
+</body>
+</html>

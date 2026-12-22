@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>Рейтинг 10 любителей тэгов за 2026.12.15-2026.12.21</h2>
+<table class="web-table">
+  <thead><tr><th>authors_name</th><th>tags_used</th><th>num_articles</th><th>unique_tags_per_aut</th><th>tags_per_article</th><th>tags_ratio_bayes</th><th>author_url</th></tr></thead>
+  <tbody><tr><td class="tagcell">AINTCLUB</td><td><div class="barcell"><span class="barvalue">61</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:11.0%; background-color:#938F66;"></div></div></div></td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:4.2%; background-color:#9A966C;"></div></div></div></td><td><div class="barcell"><span class="barvalue">61</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:18.7%; background-color:#8B8760;"></div></div></div></td><td><div class="barcell"><span class="barvalue">61,0</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:100.0%; background-color:#383621;"></div></div></div></td><td><div class="barcell"><span class="barvalue">24,5</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:100.0%; background-color:#383621;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/profile/1116606006" target="_blank">https://www.sports.ru/profile/1116606006</a></td></tr><tr><td class="tagcell">Andrey1707</td><td><div class="barcell"><span class="barvalue">557</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:100.0%; background-color:#383621;"></div></div></div></td><td><div class="barcell"><span class="barvalue">24</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:100.0%; background-color:#383621;"></div></div></div></td><td><div class="barcell"><span class="barvalue">327</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:100.0%; background-color:#383621;"></div></div></div></td><td><div class="barcell"><span class="barvalue">23,2</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:38.0%; background-color:#777451;"></div></div></div></td><td><div class="barcell"><span class="barvalue">21,9</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:89.5%; background-color:#434129;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/profile/1114175881" target="_blank">https://www.sports.ru/profile/1114175881</a></td></tr><tr><td class="tagcell">Лига Диванного Интернета</td><td><div class="barcell"><span class="barvalue">41</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:7.4%; background-color:#969369;"></div></div></div></td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:4.2%; background-color:#9A966C;"></div></div></div></td><td><div class="barcell"><span class="barvalue">41</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:12.5%; background-color:#918D65;"></div></div></div></td><td><div class="barcell"><span class="barvalue">41,0</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:67.2%; background-color:#59573B;"></div></div></div></td><td><div class="barcell"><span class="barvalue">17,8</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:72.7%; background-color:#545136;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/profile/1117273697" target="_blank">https://www.sports.ru/profile/1117273697</a></td></tr><tr><td class="tagcell">Даниил Винницкий</td><td><div class="barcell"><span class="barvalue">57</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:10.2%; background-color:#949067;"></div></div></div></td><td><div class="barcell"><span class="barvalue">2</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:8.3%; background-color:#969268;"></div></div></div></td><td><div class="barcell"><span class="barvalue">47</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:14.4%; background-color:#8F8C64;"></div></div></div></td><td><div class="barcell"><span class="barvalue">28,5</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:46.7%; background-color:#6E6B4B;"></div></div></div></td><td><div class="barcell"><span class="barvalue">17,4</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:70.9%; background-color:#565338;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/profile/1117143230" target="_blank">https://www.sports.ru/profile/1117143230</a></td></tr><tr><td class="tagcell">Александр Дорский</td><td><div class="barcell"><span class="barvalue">52</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:9.3%; background-color:#949168;"></div></div></div></td><td><div class="barcell"><span class="barvalue">2</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:8.3%; background-color:#969268;"></div></div></div></td><td><div class="barcell"><span class="barvalue">51</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:15.6%; background-color:#8E8A63;"></div></div></div></td><td><div class="barcell"><span class="barvalue">26,0</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:42.6%; background-color:#736F4E;"></div></div></div></td><td><div class="barcell"><span class="barvalue">16,1</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:65.8%; background-color:#5B583C;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/profile/1035152760" target="_blank">https://www.sports.ru/profile/1035152760</a></td></tr><tr><td class="tagcell">Антон Перепелкин</td><td><div class="barcell"><span class="barvalue">179</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:32.1%; background-color:#7D7A56;"></div></div></div></td><td><div class="barcell"><span class="barvalue">10</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:41.7%; background-color:#74704E;"></div></div></div></td><td><div class="barcell"><span class="barvalue">87</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:26.6%; background-color:#837F5A;"></div></div></div></td><td><div class="barcell"><span class="barvalue">17,9</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:29.3%; background-color:#807D58;"></div></div></div></td><td><div class="barcell"><span class="barvalue">15,9</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:65.2%; background-color:#5C593C;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/profile/71642655" target="_blank">https://www.sports.ru/profile/71642655</a></td></tr><tr><td class="tagcell">Pro100Mark</td><td><div class="barcell"><span class="barvalue">35</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:6.3%; background-color:#98946A;"></div></div></div></td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:4.2%; background-color:#9A966C;"></div></div></div></td><td><div class="barcell"><span class="barvalue">35</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:10.7%; background-color:#938F67;"></div></div></div></td><td><div class="barcell"><span class="barvalue">35,0</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:57.4%; background-color:#636142;"></div></div></div></td><td><div class="barcell"><span class="barvalue">15,8</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:64.6%; background-color:#5C593D;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/profile/74882797" target="_blank">https://www.sports.ru/profile/74882797</a></td></tr><tr><td class="tagcell">Zeleboba123</td><td><div class="barcell"><span class="barvalue">34</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:6.1%; background-color:#98946A;"></div></div></div></td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:4.2%; background-color:#9A966C;"></div></div></div></td><td><div class="barcell"><span class="barvalue">34</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:10.4%; background-color:#939067;"></div></div></div></td><td><div class="barcell"><span class="barvalue">34,0</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:55.7%; background-color:#656244;"></div></div></div></td><td><div class="barcell"><span class="barvalue">15,5</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:63.2%; background-color:#5E5B3E;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/profile/71107387" target="_blank">https://www.sports.ru/profile/71107387</a></td></tr><tr><td class="tagcell">Мячом по фактам</td><td><div class="barcell"><span class="barvalue">125</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:22.4%; background-color:#87845D;"></div></div></div></td><td><div class="barcell"><span class="barvalue">7</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:29.2%; background-color:#807D58;"></div></div></div></td><td><div class="barcell"><span class="barvalue">72</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:22.0%; background-color:#88845E;"></div></div></div></td><td><div class="barcell"><span class="barvalue">17,9</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:29.3%; background-color:#807D58;"></div></div></div></td><td><div class="barcell"><span class="barvalue">15,3</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:62.4%; background-color:#5E5C3E;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/profile/1117387109" target="_blank">https://www.sports.ru/profile/1117387109</a></td></tr><tr><td class="tagcell">Игорь Сергеев</td><td><div class="barcell"><span class="barvalue">31</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:5.6%; background-color:#98946B;"></div></div></div></td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:4.2%; background-color:#9A966C;"></div></div></div></td><td><div class="barcell"><span class="barvalue">31</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:9.5%; background-color:#949168;"></div></div></div></td><td><div class="barcell"><span class="barvalue">31,0</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:50.8%; background-color:#6A6747;"></div></div></div></td><td><div class="barcell"><span class="barvalue">14,5</span><div class="bartrack" style="width:130px;"><div class="barfill" style="width:59.1%; background-color:#625F41;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/profile/1095648267" target="_blank">https://www.sports.ru/profile/1095648267</a></td></tr></tbody>
+</table>
+
+
+<div class='undertext'>Показатели:<br>
+<b>tags_used</b> - общее кол-во тэгов, используемых автором<br>
+<b>unique_tags_per_aut</b> - кол-во уникальных тэгов, используемых автором<br>
+<b>tags_per_article</b> - фактическая доля тэгов на статью<br>
+<b>tags_ratio_bayes</b> - доля тэгов на статью; сглаженный через байесовское среднее рейтинг.<br>
+<br>Выборка:<br>Статьи, получившие столько же (или больше) голосов, сколько получили 95% статей, но не меньше 3.<br>
+    </div>
+
+</body>
+</html>

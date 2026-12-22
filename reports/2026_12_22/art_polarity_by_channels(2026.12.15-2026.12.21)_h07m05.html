@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>Средняя полярность статей в разрезе каналов за 2026.12.15 - 2026.12.21</h2>
+<table class="web-table">
+  <thead><tr><th>channel_name</th><th>polarity</th><th>votes_mean</th><th>dislikes_ratio_pct</th><th>articles_count</th></tr></thead>
+  <tbody><tr><td class="tagcell">figure-skating</td><td><div class="barcell"><span class="barvalue">1,03</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td><td><div class="barcell"><span class="barvalue">79,62</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:98.8%; background-color:#C0BEB2;"></div></div></div></td><td><div class="barcell"><span class="barvalue">22,90</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:87.1%; background-color:#ABA99E;"></div></div></div></td><td><div class="barcell"><span class="barvalue">32</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:18.3%; background-color:#2E2E2C;"></div></div></div></td></tr><tr><td class="tagcell">others</td><td><div class="barcell"><span class="barvalue">0,67</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:65.5%; background-color:#84827A;"></div></div></div></td><td><div class="barcell"><span class="barvalue">46,00</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:57.1%; background-color:#74736C;"></div></div></div></td><td><div class="barcell"><span class="barvalue">16,90</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:64.3%; background-color:#818078;"></div></div></div></td><td><div class="barcell"><span class="barvalue">5</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:2.9%; background-color:#121212;"></div></div></div></td></tr><tr><td class="tagcell">automoto</td><td><div class="barcell"><span class="barvalue">0,64</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:61.8%; background-color:#7D7C74;"></div></div></div></td><td><div class="barcell"><span class="barvalue">39,50</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:49.0%; background-color:#66655F;"></div></div></div></td><td><div class="barcell"><span class="barvalue">14,20</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:54.0%; background-color:#6F6E67;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:2.3%; background-color:#111111;"></div></div></div></td></tr><tr><td class="tagcell">tennis</td><td><div class="barcell"><span class="barvalue">0,29</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:28.4%; background-color:#40403C;"></div></div></div></td><td><div class="barcell"><span class="barvalue">80,62</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td><td><div class="barcell"><span class="barvalue">8,00</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:30.4%; background-color:#444340;"></div></div></div></td><td><div class="barcell"><span class="barvalue">8</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:4.6%; background-color:#151515;"></div></div></div></td></tr><tr><td class="tagcell">football</td><td><div class="barcell"><span class="barvalue">0,21</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:20.7%; background-color:#333230;"></div></div></div></td><td><div class="barcell"><span class="barvalue">52,41</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:65.0%; background-color:#83817A;"></div></div></div></td><td><div class="barcell"><span class="barvalue">6,00</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:22.8%; background-color:#363633;"></div></div></div></td><td><div class="barcell"><span class="barvalue">175</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td></tr><tr><td class="tagcell">boxing</td><td><div class="barcell"><span class="barvalue">0,19</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:18.7%; background-color:#2F2E2C;"></div></div></div></td><td><div class="barcell"><span class="barvalue">62,00</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:76.9%; background-color:#98978D;"></div></div></div></td><td><div class="barcell"><span class="barvalue">26,30</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td><td><div class="barcell"><span class="barvalue">7</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:4.0%; background-color:#141414;"></div></div></div></td></tr><tr><td class="tagcell">hockey</td><td><div class="barcell"><span class="barvalue">0,18</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:17.5%; background-color:#2D2C2A;"></div></div></div></td><td><div class="barcell"><span class="barvalue">43,52</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:54.0%; background-color:#6F6E67;"></div></div></div></td><td><div class="barcell"><span class="barvalue">7,50</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:28.5%; background-color:#41403D;"></div></div></div></td><td><div class="barcell"><span class="barvalue">42</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:24.0%; background-color:#383835;"></div></div></div></td></tr></tbody>
+</table>
+
+
+<div class='undertext'>Показатели:<br>
+<b>polarity</b> - метрика, отражающая неопределённость пользователей в оценке статьи (чем больше, тем уже разрыв между лайками и дизлайками)<br>
+<b>articles_count</b> - количество статей <i>из выборки</i> в канале<br>
+<b>dislikes_ratio_pct</b> - средний процент дизлайков в таковых статьях.<br>
+<br>Выборка:<br>Учитываются статьи, получившие больше медианного значения голосов (но не менее 20-и), в каналах, содержащих не менее 3 статей.
+        </div>
+
+</body>
+</html>

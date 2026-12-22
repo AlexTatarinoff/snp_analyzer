@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>Топ-5 статей на канале hockey</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Умер Антти Ниеми. Он прошел путь от водителя «Замбони» до обладателя Кубка Стэнли</td><td><div class="barcell"><span class="barvalue">159</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3718274.html" target="_blank">https://www.sports.ru/hockey/blogs/3718274.html</a></td><td class="tagcell">Юрий Безуглый</td></tr><tr><td class="tagcell">Видели, как Ротенберг лупил кувалдой по шине в раздевалке? Вот откуда такая традиция</td><td><div class="barcell"><span class="barvalue">106</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:66.7%; background-color:#598BC5;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3706937.html" target="_blank">https://www.sports.ru/hockey/blogs/3706937.html</a></td><td class="tagcell">Александр Плеханов</td></tr><tr><td class="tagcell">«Металлург» открыл академию – и это объект топ-уровня! Я убедился лично</td><td><div class="barcell"><span class="barvalue">85</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:53.5%; background-color:#719ECF;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3713978.html" target="_blank">https://www.sports.ru/hockey/blogs/3713978.html</a></td><td class="tagcell">Павел Мельников</td></tr><tr><td class="tagcell">«Нас отхлестали советским шлангом». Секреты первой Суперсерии: ЦСКА и «Крылья» против НХЛ</td><td><div class="barcell"><span class="barvalue">83</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:52.2%; background-color:#74A0D0;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3706115.html" target="_blank">https://www.sports.ru/hockey/blogs/3706115.html</a></td><td class="tagcell">Денис Романцов</td></tr><tr><td class="tagcell">Кто едет исправлять прошлогодние провалы? Состав сборной Канады на МЧМ-2027</td><td><div class="barcell"><span class="barvalue">76</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:47.8%; background-color:#7CA6D3;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3539121.html" target="_blank">https://www.sports.ru/hockey/blogs/3539121.html</a></td><td class="tagcell">Филипп Майков, Аркадий Паровозов_1116784611</td></tr></tbody>
+</table>
+
+
+</body>
+</html>

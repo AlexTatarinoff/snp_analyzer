@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>Топ-5 статей на канале amfootball</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Возвращение Супермена, слёзы Ричардсона и первый участник плей-офф. Что мы увидели в 14-м туре НФЛ</td><td><div class="barcell"><span class="barvalue">25</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/amfootball/blogs/3707104.html" target="_blank">https://www.sports.ru/amfootball/blogs/3707104.html</a></td><td class="tagcell">Станислав Рынкевич</td></tr><tr><td class="tagcell">Неделя 15 НФЛ. Превью: неделя-гильотина</td><td><div class="barcell"><span class="barvalue">22</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:88.0%; background-color:#ACABA0;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/amfootball/blogs/3708731.html" target="_blank">https://www.sports.ru/amfootball/blogs/3708731.html</a></td><td class="tagcell">Глеб_Игнатьев</td></tr><tr><td class="tagcell">Первый раунд плей-офф НСАА. Обзор</td><td><div class="barcell"><span class="barvalue">18</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:72.0%; background-color:#8F8E85;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/amfootball/blogs/3715790.html" target="_blank">https://www.sports.ru/amfootball/blogs/3715790.html</a></td><td class="tagcell">Глеб_Игнатьев</td></tr><tr><td class="tagcell">Неделя 15 НФЛ. Обзор: неделя плохого футбола</td><td><div class="barcell"><span class="barvalue">18</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:72.0%; background-color:#8F8E85;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/amfootball/blogs/3718156.html" target="_blank">https://www.sports.ru/amfootball/blogs/3718156.html</a></td><td class="tagcell">Глеб_Игнатьев</td></tr><tr><td class="tagcell">НФЛ в субботу 15 недели. Обзор матчей</td><td><div class="barcell"><span class="barvalue">17</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:68.0%; background-color:#88877F;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/amfootball/blogs/3715913.html" target="_blank">https://www.sports.ru/amfootball/blogs/3715913.html</a></td><td class="tagcell">Глеб_Игнатьев</td></tr></tbody>
+</table>
+
+
+</body>
+</html>

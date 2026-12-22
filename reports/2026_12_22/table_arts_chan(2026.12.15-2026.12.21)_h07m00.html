@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>Количество статей по каналам за период 2026.12.15-2026.12.21</h2>
+<table class="web-table">
+  <thead><tr><th>канал (вид спорта)</th><th>кол-во статей</th></tr></thead>
+  <tbody><tr><td class="tagcell">football</td><td><div class="barcell"><span class="barvalue">577</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td></tr><tr><td class="tagcell">hockey</td><td><div class="barcell"><span class="barvalue">141</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:24.4%; background-color:#A8C7E5;"></div></div></div></td></tr><tr><td class="tagcell">figure-skating</td><td><div class="barcell"><span class="barvalue">59</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:10.2%; background-color:#C3DBF0;"></div></div></div></td></tr><tr><td class="tagcell">basketball</td><td><div class="barcell"><span class="barvalue">37</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:6.4%; background-color:#CAE1F3;"></div></div></div></td></tr><tr><td class="tagcell">betting</td><td><div class="barcell"><span class="barvalue">28</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:4.9%; background-color:#CDE3F4;"></div></div></div></td></tr><tr><td class="tagcell">boxing</td><td><div class="barcell"><span class="barvalue">24</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:4.2%; background-color:#CEE4F5;"></div></div></div></td></tr><tr><td class="tagcell">amfootball</td><td><div class="barcell"><span class="barvalue">19</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:3.3%; background-color:#D0E5F5;"></div></div></div></td></tr><tr><td class="tagcell">automoto</td><td><div class="barcell"><span class="barvalue">17</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:2.9%; background-color:#D0E6F6;"></div></div></div></td></tr><tr><td class="tagcell">skiing</td><td><div class="barcell"><span class="barvalue">14</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:2.4%; background-color:#D1E7F6;"></div></div></div></td></tr><tr><td class="tagcell">others</td><td><div class="barcell"><span class="barvalue">14</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:2.4%; background-color:#D1E7F6;"></div></div></div></td></tr><tr><td class="tagcell">tennis</td><td><div class="barcell"><span class="barvalue">11</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:1.9%; background-color:#D2E7F7;"></div></div></div></td></tr><tr><td class="tagcell">health</td><td><div class="barcell"><span class="barvalue">9</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:1.6%; background-color:#D3E8F7;"></div></div></div></td></tr><tr><td class="tagcell">aquatics</td><td><div class="barcell"><span class="barvalue">7</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:1.2%; background-color:#D4E8F7;"></div></div></div></td></tr><tr><td class="tagcell">volleyball</td><td><div class="barcell"><span class="barvalue">6</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:1.0%; background-color:#D4E9F7;"></div></div></div></td></tr><tr><td class="tagcell">futsal</td><td><div class="barcell"><span class="barvalue">6</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:1.0%; background-color:#D4E9F7;"></div></div></div></td></tr><tr><td class="tagcell">handball</td><td><div class="barcell"><span class="barvalue">5</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.9%; background-color:#D4E9F7;"></div></div></div></td></tr><tr><td class="tagcell">cycle-racing</td><td><div class="barcell"><span class="barvalue">5</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.9%; background-color:#D4E9F7;"></div></div></div></td></tr><tr><td class="tagcell">athletics</td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.7%; background-color:#D5E9F7;"></div></div></div></td></tr><tr><td class="tagcell">chess</td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.7%; background-color:#D5E9F7;"></div></div></div></td></tr><tr><td class="tagcell">poker</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.5%; background-color:#D5E9F8;"></div></div></div></td></tr><tr><td class="tagcell">exotic</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.5%; background-color:#D5E9F8;"></div></div></div></td></tr><tr><td class="tagcell">style</td><td><div class="barcell"><span class="barvalue">2</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.3%; background-color:#D5EAF8;"></div></div></div></td></tr><tr><td class="tagcell">bobsleigh</td><td><div class="barcell"><span class="barvalue">2</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.3%; background-color:#D5EAF8;"></div></div></div></td></tr><tr><td class="tagcell">biathlon</td><td><div class="barcell"><span class="barvalue">2</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.3%; background-color:#D5EAF8;"></div></div></div></td></tr><tr><td class="tagcell">fencing</td><td><div class="barcell"><span class="barvalue">2</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.3%; background-color:#D5EAF8;"></div></div></div></td></tr><tr><td class="tagcell">extreme</td><td><div class="barcell"><span class="barvalue">2</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.3%; background-color:#D5EAF8;"></div></div></div></td></tr><tr><td class="tagcell">skating</td><td><div class="barcell"><span class="barvalue">2</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.3%; background-color:#D5EAF8;"></div></div></div></td></tr><tr><td class="tagcell">martialarts</td><td><div class="barcell"><span class="barvalue">2</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.3%; background-color:#D5EAF8;"></div></div></div></td></tr><tr><td class="tagcell">gymnastics</td><td><div class="barcell"><span class="barvalue">2</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.3%; background-color:#D5EAF8;"></div></div></div></td></tr><tr><td class="tagcell">baseball</td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.2%; background-color:#D6EAF8;"></div></div></div></td></tr><tr><td class="tagcell">equestrian</td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.2%; background-color:#D6EAF8;"></div></div></div></td></tr><tr><td class="tagcell">golf</td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.2%; background-color:#D6EAF8;"></div></div></div></td></tr><tr><td class="tagcell">sailing</td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.2%; background-color:#D6EAF8;"></div></div></div></td></tr><tr><td class="tagcell">wrestling</td><td><div class="barcell"><span class="barvalue">1</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:0.2%; background-color:#D6EAF8;"></div></div></div></td></tr></tbody>
+</table>
+<br>
+<img src="chart_arts_chan(2026.12.15-2026.12.21)_h07m00.png" width="55%" height="55%">
+
+</body>
+</html>

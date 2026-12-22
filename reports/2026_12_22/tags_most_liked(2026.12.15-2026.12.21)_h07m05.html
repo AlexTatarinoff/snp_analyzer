@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>Топ тэгов по средним лайкам за 2026.12.15 - 2026.12.21</h2>
+<table class="web-table">
+  <thead><tr><th>tag_name</th><th>likes_mean</th><th>art_count</th><th>dislikes_pct</th><th>votes_mean</th><th>polarity_mean</th><th>authors_num</th></tr></thead>
+  <tbody><tr><td class="tagcell">Сергей Семак</td><td><div class="barcell"><span class="barvalue">136</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:28.6%; background-color:#A0C1E2;"></div></div></div></td><td><div class="barcell"><span class="barvalue">15,10</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:60.4%; background-color:#6494C9;"></div></div></div></td><td><div class="barcell"><span class="barvalue">150</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:78.9%; background-color:#427ABB;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,69</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:57.4%; background-color:#6A99CC;"></div></div></div></td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:37.5%; background-color:#90B5DB;"></div></div></div></td></tr><tr><td class="tagcell">Манфред Угальде</td><td><div class="barcell"><span class="barvalue">136</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:28.6%; background-color:#A0C1E2;"></div></div></div></td><td><div class="barcell"><span class="barvalue">22,10</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:88.4%; background-color:#306CB4;"></div></div></div></td><td><div class="barcell"><span class="barvalue">190</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,19</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:15.8%; background-color:#B8D4EC;"></div></div></div></td><td><div class="barcell"><span class="barvalue">5</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:62.5%; background-color:#6091C8;"></div></div></div></td></tr><tr><td class="tagcell">Спартак Кострома</td><td><div class="barcell"><span class="barvalue">103</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:75.7%; background-color:#487EBE;"></div></div></div></td><td><div class="barcell"><span class="barvalue">5</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:35.7%; background-color:#93B7DC;"></div></div></div></td><td><div class="barcell"><span class="barvalue">13,30</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:53.2%; background-color:#729ECF;"></div></div></div></td><td><div class="barcell"><span class="barvalue">109</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:57.4%; background-color:#6A99CC;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,53</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:44.3%; background-color:#83ABD6;"></div></div></div></td><td><div class="barcell"><span class="barvalue">5</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:62.5%; background-color:#6091C8;"></div></div></div></td></tr><tr><td class="tagcell">Егор Корнев</td><td><div class="barcell"><span class="barvalue">96</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:70.6%; background-color:#5186C2;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:28.6%; background-color:#A0C1E2;"></div></div></div></td><td><div class="barcell"><span class="barvalue">6,40</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:25.6%; background-color:#A6C6E4;"></div></div></div></td><td><div class="barcell"><span class="barvalue">105</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:55.3%; background-color:#6E9CCD;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,20</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:16.9%; background-color:#B6D2EB;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:50.0%; background-color:#78A3D2;"></div></div></div></td></tr><tr><td class="tagcell">Мирра Андреева</td><td><div class="barcell"><span class="barvalue">92</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:67.6%; background-color:#578AC4;"></div></div></div></td><td><div class="barcell"><span class="barvalue">5</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:35.7%; background-color:#93B7DC;"></div></div></div></td><td><div class="barcell"><span class="barvalue">13,00</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:52.0%; background-color:#74A0D0;"></div></div></div></td><td><div class="barcell"><span class="barvalue">106</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:55.8%; background-color:#6D9BCD;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,48</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:39.5%; background-color:#8CB2DA;"></div></div></div></td><td><div class="barcell"><span class="barvalue">5</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:62.5%; background-color:#6091C8;"></div></div></div></td></tr><tr><td class="tagcell">Гран-при</td><td><div class="barcell"><span class="barvalue">90</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:66.2%; background-color:#5A8CC5;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:28.6%; background-color:#A0C1E2;"></div></div></div></td><td><div class="barcell"><span class="barvalue">12,20</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:48.8%; background-color:#7AA5D2;"></div></div></div></td><td><div class="barcell"><span class="barvalue">106</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:55.8%; background-color:#6D9BCD;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,45</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:37.6%; background-color:#8FB5DB;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:50.0%; background-color:#78A3D2;"></div></div></div></td></tr><tr><td class="tagcell">Даллас</td><td><div class="barcell"><span class="barvalue">79</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:58.1%; background-color:#6998CB;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:28.6%; background-color:#A0C1E2;"></div></div></div></td><td><div class="barcell"><span class="barvalue">2,60</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:10.4%; background-color:#C2DBF0;"></div></div></div></td><td><div class="barcell"><span class="barvalue">81</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:42.6%; background-color:#86ADD7;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,08</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:6.6%; background-color:#CAE1F3;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:50.0%; background-color:#78A3D2;"></div></div></div></td></tr><tr><td class="tagcell">Александра Игнатова (Трусова)</td><td><div class="barcell"><span class="barvalue">77</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:56.6%; background-color:#6C9ACC;"></div></div></div></td><td><div class="barcell"><span class="barvalue">14</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td><div class="barcell"><span class="barvalue">11,90</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:47.6%; background-color:#7DA6D3;"></div></div></div></td><td><div class="barcell"><span class="barvalue">89</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:46.8%; background-color:#7EA7D4;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,44</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:36.7%; background-color:#91B6DC;"></div></div></div></td><td><div class="barcell"><span class="barvalue">8</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td></tr><tr><td class="tagcell">отстранение и возвращение России</td><td><div class="barcell"><span class="barvalue">76</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:55.9%; background-color:#6D9BCD;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:28.6%; background-color:#A0C1E2;"></div></div></div></td><td><div class="barcell"><span class="barvalue">25,00</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td><div class="barcell"><span class="barvalue">114</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:60.0%; background-color:#6595CA;"></div></div></div></td><td><div class="barcell"><span class="barvalue">1,20</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:50.0%; background-color:#78A3D2;"></div></div></div></td></tr><tr><td class="tagcell">Финал Гран-при по фигурному катанию</td><td><div class="barcell"><span class="barvalue">73</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:53.7%; background-color:#719ECF;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:28.6%; background-color:#A0C1E2;"></div></div></div></td><td><div class="barcell"><span class="barvalue">7,90</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:31.6%; background-color:#9BBDE0;"></div></div></div></td><td><div class="barcell"><span class="barvalue">82</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:43.2%; background-color:#85ADD7;"></div></div></div></td><td><div class="barcell"><span class="barvalue">0,26</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:21.5%; background-color:#AECBE7;"></div></div></div></td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:150px;"><div class="barfill" style="width:50.0%; background-color:#78A3D2;"></div></div></div></td></tr></tbody>
+</table>
+
+
+<div class='undertext'>Показатели:<br>
+<b>dislikes_pct</b> - средний процент дизлайков для статей с данным тэгом<br>
+<b>art_count</b> - количество статей с данным тэгом из выборки<br>
+<b>likes_mean</b> - среднее <i>абсолютное</i> количество лайков<br>
+<b>authors_num</b> - количество авторов, использовавших данный тэг в статьях из выборки.<br>
+<br>Выборка:<br>статьи, получившие за указанный период столько же (или больше) голосов, сколько получили 95% статей, но не меньше 3.
+<br>Считаются тэги, которые упоминаются как минимум в 4 таких статьях.
+    </div>
+
+</body>
+</html>
