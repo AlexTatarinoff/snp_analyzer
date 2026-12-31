@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>Статьи: топ-10 по полярности за 2026.12.24 - 2026.12.30</h2>
+<table class="web-table">
+  <thead><tr><th>polarity</th><th>title</th><th>channel_name</th><th>article_url</th><th>authors_name</th><th>dislikes_ratio</th><th>votes_total</th></tr></thead>
+  <tbody><tr><td><div class="barcell"><span class="barvalue">4,00</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td><td class="tagcell">Шлеменко с поясом в 42, чемпиона увезли на скорой, 7-дневное голодание. Главный MMA-турнир года в России</td><td class="tagcell">boxing</td><td class="tagcell"><a href="https://www.sports.ru/boxing/blogs/3728475.html" target="_blank">https://www.sports.ru/boxing/blogs/3728475.html</a></td><td class="tagcell">Вадим Тихомиров</td><td><div class="barcell"><span class="barvalue">0,47</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td><td><div class="barcell"><span class="barvalue">32</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:8.9%; background-color:#1D1D1C;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">3,91</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:97.7%; background-color:#BEBCB0;"></div></div></div></td><td class="tagcell">Мы выпустили новое приложение Спортса”</td><td class="tagcell">football</td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3722958.html" target="_blank">https://www.sports.ru/football/blogs/3722958.html</a></td><td class="tagcell">Константин Ловков</td><td><div class="barcell"><span class="barvalue">0,47</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:99.6%; background-color:#C1BFB3;"></div></div></div></td><td><div class="barcell"><span class="barvalue">360</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">3,25</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:81.2%; background-color:#A09E95;"></div></div></div></td><td class="tagcell">Как изменился лого КХЛ, что нового в трансляциях, когда ждать русскую графику? Рассказывают дизайнер и лига</td><td class="tagcell">hockey</td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3726213.html" target="_blank">https://www.sports.ru/hockey/blogs/3726213.html</a></td><td class="tagcell">Павел Мельников</td><td><div class="barcell"><span class="barvalue">0,45</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:95.4%; background-color:#BAB8AC;"></div></div></div></td><td><div class="barcell"><span class="barvalue">38</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:10.6%; background-color:#20201F;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">3,03</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:75.6%; background-color:#96948B;"></div></div></div></td><td class="tagcell">Рейтинг тренеров в нашей фигурке. Здесь все – Этери, Плющенко и даже 22-летняя девушка с Профи.ру</td><td class="tagcell">figure-skating</td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3722759.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3722759.html</a></td><td class="tagcell">Алексей Авдохин</td><td><div class="barcell"><span class="barvalue">0,44</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:93.6%; background-color:#B6B4A9;"></div></div></div></td><td><div class="barcell"><span class="barvalue">57</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:15.8%; background-color:#2A2927;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">2,81</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:70.2%; background-color:#8C8B82;"></div></div></div></td><td class="tagcell">Как смотрели ЧМ на «Кинопоиске»: засыпали в перерыве, болели за Аргентину, переключились на КХЛ и «Три кота»</td><td class="tagcell">football</td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3733397.html" target="_blank">https://www.sports.ru/football/blogs/3733397.html</a></td><td class="tagcell">Игорь Сергеев</td><td><div class="barcell"><span class="barvalue">0,43</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:91.4%; background-color:#B2B1A6;"></div></div></div></td><td><div class="barcell"><span class="barvalue">21</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:5.8%; background-color:#181717;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">2,50</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:62.6%; background-color:#7E7D75;"></div></div></div></td><td class="tagcell">18 людей в нашей фигурке, которым аплодируем за 2026-й</td><td class="tagcell">figure-skating</td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3726479.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3726479.html</a></td><td class="tagcell">Ксения Курашкина</td><td><div class="barcell"><span class="barvalue">0,41</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:87.8%; background-color:#ACAAA0;"></div></div></div></td><td><div class="barcell"><span class="barvalue">85</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:23.6%; background-color:#383734;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">2,46</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:61.5%; background-color:#7C7B74;"></div></div></div></td><td class="tagcell">Заварухин – пятый главный тренер «Магнитки»! Всего за один сезон</td><td class="tagcell">hockey</td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3734135.html" target="_blank">https://www.sports.ru/hockey/blogs/3734135.html</a></td><td class="tagcell">Павел Мельников</td><td><div class="barcell"><span class="barvalue">0,41</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:87.3%; background-color:#ABA99F;"></div></div></div></td><td><div class="barcell"><span class="barvalue">22</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:6.1%; background-color:#181817;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">2,12</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:52.9%; background-color:#6D6C65;"></div></div></div></td><td class="tagcell">Как допускали Россию в 2026-м: у хоккея – суды, у фигурки – все сложно, а где-то – вообще без бана</td><td class="tagcell">figure-skating</td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3728893.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3728893.html</a></td><td class="tagcell">Антон Пилясов, Мария Селенкова</td><td><div class="barcell"><span class="barvalue">0,38</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:82.1%; background-color:#A2A096;"></div></div></div></td><td><div class="barcell"><span class="barvalue">26</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:7.2%; background-color:#1A1A19;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">1,77</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:44.4%; background-color:#5D5C57;"></div></div></div></td><td class="tagcell">Пиво не вернули на стадионы. Очень грустно</td><td class="tagcell">football</td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3726231.html" target="_blank">https://www.sports.ru/football/blogs/3726231.html</a></td><td class="tagcell">Александр Головин</td><td><div class="barcell"><span class="barvalue">0,35</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:75.5%; background-color:#96948B;"></div></div></div></td><td><div class="barcell"><span class="barvalue">195</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:54.2%; background-color:#6F6E67;"></div></div></div></td></tr><tr><td><div class="barcell"><span class="barvalue">1,69</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:42.2%; background-color:#595953;"></div></div></div></td><td class="tagcell">На хоккейном МЧМ какая-то дичь: команды лают друг на друга, а игроки избегают рукопожатий</td><td class="tagcell">hockey</td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3733420.html" target="_blank">https://www.sports.ru/hockey/blogs/3733420.html</a></td><td class="tagcell">Артем Сериков</td><td><div class="barcell"><span class="barvalue">0,34</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:73.6%; background-color:#929188;"></div></div></div></td><td><div class="barcell"><span class="barvalue">58</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:16.1%; background-color:#2A2A28;"></div></div></div></td></tr></tbody>
+</table>
+
+
+<div class='undertext'>Показатели:<br>
+<b>polarity</b> - метрика, отражающая неопределённость пользователей в оценке статьи (чем больше, тем уже разрыв между лайками и дизлайками) <br>
+<b>dislikes_ratio</b> - доля дизлайков конкретной статьи<br>
+<br>Выборка:<br>Учитываются статьи, получившие больше медианного значения голосов, но не менее 20-и.
+        </div>
+
+</body>
+</html>

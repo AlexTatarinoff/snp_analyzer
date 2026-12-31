@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>ТОП-10 статей с наибольшим количеством голосов за период 2026.12.24-2026.12.30</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>channel_name</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Кержаков – почему теперь не тренер, а политик. Большое интервью Кораблеву</td><td class="tagcell">football</td><td><div class="barcell"><span class="barvalue">694</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3728628.html" target="_blank">https://www.sports.ru/football/blogs/3728628.html</a></td><td class="tagcell">Вадим Кораблев</td></tr><tr><td class="tagcell">Мы выпустили новое приложение Спортса”</td><td class="tagcell">football</td><td><div class="barcell"><span class="barvalue">360</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:51.9%; background-color:#74A0D0;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3722958.html" target="_blank">https://www.sports.ru/football/blogs/3722958.html</a></td><td class="tagcell">Константин Ловков</td></tr><tr><td class="tagcell">Татьяна Тарасова научила нас смотреть фигурное катание</td><td class="tagcell">figure-skating</td><td><div class="barcell"><span class="barvalue">310</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:44.7%; background-color:#82ABD6;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3731447.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3731447.html</a></td><td class="tagcell">Полина Крутихина</td></tr><tr><td class="tagcell">20 лучших комментариев-2026</td><td class="tagcell">football</td><td><div class="barcell"><span class="barvalue">297</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:42.8%; background-color:#86ADD7;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3732965.html" target="_blank">https://www.sports.ru/football/blogs/3732965.html</a></td><td class="tagcell">Азатхан Чекабаев, Дмитрий Письменский</td></tr><tr><td class="tagcell">«В перерыве офигевали и не могли сдержать улыбки». Как ЦСКА разгромил «Реал» на «Бернабеу»</td><td class="tagcell">football</td><td><div class="barcell"><span class="barvalue">258</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:37.2%; background-color:#90B5DB;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3727638.html" target="_blank">https://www.sports.ru/football/blogs/3727638.html</a></td><td class="tagcell">Игорь Акинфеeв</td></tr><tr><td class="tagcell">Свежие поручения Путина: сократить траты на профспорт, улучшить судейство и провести водный ЧМ</td><td class="tagcell">others</td><td><div class="barcell"><span class="barvalue">257</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:37.0%; background-color:#90B5DB;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/others/blogs/3727738.html" target="_blank">https://www.sports.ru/others/blogs/3727738.html</a></td><td class="tagcell">Антон Пилясов</td></tr><tr><td class="tagcell">Умерла Татьяна Тарасова – легенда фигурного катания</td><td class="tagcell">figure-skating</td><td><div class="barcell"><span class="barvalue">255</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:36.7%; background-color:#91B6DC;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3731220.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3731220.html</a></td><td class="tagcell">Антон Пилясов</td></tr><tr><td class="tagcell">Русские итоги первой части сезона НХЛ-2026/27</td><td class="tagcell">hockey</td><td><div class="barcell"><span class="barvalue">244</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:35.2%; background-color:#94B8DD;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3724511.html" target="_blank">https://www.sports.ru/hockey/blogs/3724511.html</a></td><td class="tagcell">Иван Павлов</td></tr><tr><td class="tagcell">Сложно ли догнать Бэйла? Новогодний пост Смертина про Boxing Day</td><td class="tagcell">football</td><td><div class="barcell"><span class="barvalue">239</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:34.4%; background-color:#95B9DD;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3728626.html" target="_blank">https://www.sports.ru/football/blogs/3728626.html</a></td><td class="tagcell">Алексей Смертин</td></tr><tr><td class="tagcell">Целых пять причин, почему «МЮ»  все же вылетит из АПЛ</td><td class="tagcell">football</td><td><div class="barcell"><span class="barvalue">201</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:29.0%; background-color:#A0C1E2;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3727338.html" target="_blank">https://www.sports.ru/football/blogs/3727338.html</a></td><td class="tagcell">Английский_пациент</td></tr></tbody>
+</table>
+
+
+</body>
+</html>

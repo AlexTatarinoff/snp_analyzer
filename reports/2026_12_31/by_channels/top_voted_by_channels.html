@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h1>Статьи-лидеры по количеству голосов в разрезе каналов за период 2026.12.24-2026.12.30</h1>
+
+<h2>Топ-5 статей на канале football</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Кержаков – почему теперь не тренер, а политик. Большое интервью Кораблеву</td><td><div class="barcell"><span class="barvalue">694</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#2D3F54;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3728628.html" target="_blank">https://www.sports.ru/football/blogs/3728628.html</a></td><td class="tagcell">Вадим Кораблев</td></tr><tr><td class="tagcell">Мы выпустили новое приложение Спортса”</td><td><div class="barcell"><span class="barvalue">360</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:51.9%; background-color:#4F8369;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3722958.html" target="_blank">https://www.sports.ru/football/blogs/3722958.html</a></td><td class="tagcell">Константин Ловков</td></tr><tr><td class="tagcell">20 лучших комментариев-2026</td><td><div class="barcell"><span class="barvalue">297</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:42.8%; background-color:#55906D;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3732965.html" target="_blank">https://www.sports.ru/football/blogs/3732965.html</a></td><td class="tagcell">Азатхан Чекабаев, Дмитрий Письменский</td></tr><tr><td class="tagcell">«В перерыве офигевали и не могли сдержать улыбки». Как ЦСКА разгромил «Реал» на «Бернабеу»</td><td><div class="barcell"><span class="barvalue">258</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:37.2%; background-color:#599870;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3727638.html" target="_blank">https://www.sports.ru/football/blogs/3727638.html</a></td><td class="tagcell">Игорь Акинфеeв</td></tr><tr><td class="tagcell">Сложно ли догнать Бэйла? Новогодний пост Смертина про Boxing Day</td><td><div class="barcell"><span class="barvalue">239</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:34.4%; background-color:#5B9B71;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3728626.html" target="_blank">https://www.sports.ru/football/blogs/3728626.html</a></td><td class="tagcell">Алексей Смертин</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале hockey</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Русские итоги первой части сезона НХЛ-2026/27</td><td><div class="barcell"><span class="barvalue">244</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3724511.html" target="_blank">https://www.sports.ru/hockey/blogs/3724511.html</a></td><td class="tagcell">Иван Павлов</td></tr><tr><td class="tagcell">«Шестеркин по-русски проставился за свой гол: оливье, селедка под шубой, блины с икрой». Большое интервью из Нью-Йорка</td><td><div class="barcell"><span class="barvalue">199</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:81.6%; background-color:#3D76B9;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3728464.html" target="_blank">https://www.sports.ru/hockey/blogs/3728464.html</a></td><td class="tagcell">Денис Романцов</td></tr><tr><td class="tagcell">Скандал из-за интервью в матче КХЛ: Наталья Кларк разозлилась на игрока «Спартака»</td><td><div class="barcell"><span class="barvalue">131</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:53.7%; background-color:#719ECF;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3738381.html" target="_blank">https://www.sports.ru/hockey/blogs/3738381.html</a></td><td class="tagcell">Артем Сериков</td></tr><tr><td class="tagcell">Русская молодежка на МЧМ-2027. Какой она могла бы быть</td><td><div class="barcell"><span class="barvalue">100</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:41.0%; background-color:#89B0D8;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3726323.html" target="_blank">https://www.sports.ru/hockey/blogs/3726323.html</a></td><td class="tagcell">Алексей Белов</td></tr><tr><td class="tagcell">Рейтинг силы команд НХЛ. Неделя 13</td><td><div class="barcell"><span class="barvalue">82</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:33.6%; background-color:#97BADE;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3731067.html" target="_blank">https://www.sports.ru/hockey/blogs/3731067.html</a></td><td class="tagcell">Zeleboba123</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале boxing</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">26 вещей, которые сделал Хабиб в 2026-м</td><td><div class="barcell"><span class="barvalue">95</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#A60321;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/boxing/blogs/3727448.html" target="_blank">https://www.sports.ru/boxing/blogs/3727448.html</a></td><td class="tagcell">Руслан Мороз</td></tr><tr><td class="tagcell">«Ты черт и провокатор. Радуйся, что не уснул здесь». Шара Буллет подрался с экс-бойцом UFC</td><td><div class="barcell"><span class="barvalue">93</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:97.9%; background-color:#A70623;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/boxing/blogs/3735497.html" target="_blank">https://www.sports.ru/boxing/blogs/3735497.html</a></td><td class="tagcell">Василий  Осколков</td></tr><tr><td class="tagcell">Как «Рокки» изменил кино</td><td><div class="barcell"><span class="barvalue">54</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:56.8%; background-color:#BC4946;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/boxing/blogs/3726557.html" target="_blank">https://www.sports.ru/boxing/blogs/3726557.html</a></td><td class="tagcell">Денис Дорофеев</td></tr><tr><td class="tagcell">25 фактов про лестницу Рокки – сакральное место для кино и спорта</td><td><div class="barcell"><span class="barvalue">39</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:41.1%; background-color:#C46254;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/boxing/blogs/3698380.html" target="_blank">https://www.sports.ru/boxing/blogs/3698380.html</a></td><td class="tagcell">Дима Проскурин</td></tr><tr><td class="tagcell">Шлеменко с поясом в 42, чемпиона увезли на скорой, 7-дневное голодание. Главный MMA-турнир года в России</td><td><div class="barcell"><span class="barvalue">32</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:33.7%; background-color:#C86E5A;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/boxing/blogs/3728475.html" target="_blank">https://www.sports.ru/boxing/blogs/3728475.html</a></td><td class="tagcell">Вадим Тихомиров</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале automoto</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Как команда «Рейсинг Буллз» впервые за 20 лет стала 5-й в «Ф1»: путь от Феттеля и Ферстаппена до Лоусона и Линдблада</td><td><div class="barcell"><span class="barvalue">28</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#383621;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/automoto/blogs/3703006.html" target="_blank">https://www.sports.ru/automoto/blogs/3703006.html</a></td><td class="tagcell">V3ttel</td></tr><tr><td class="tagcell">F1 2026: рейтинг гонок сезона</td><td><div class="barcell"><span class="barvalue">18</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:64.3%; background-color:#5C5A3D;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/automoto/blogs/3728892.html" target="_blank">https://www.sports.ru/automoto/blogs/3728892.html</a></td><td class="tagcell">Viktorovich67</td></tr><tr><td class="tagcell">Опубликован список участников Формулы-1 на 2027 год</td><td><div class="barcell"><span class="barvalue">17</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:60.7%; background-color:#605D40;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/automoto/blogs/3726272.html" target="_blank">https://www.sports.ru/automoto/blogs/3726272.html</a></td><td class="tagcell">Александр Шутов_</td></tr><tr><td class="tagcell">«Я просто делала чай»: Глава 8</td><td><div class="barcell"><span class="barvalue">15</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:53.6%; background-color:#676445;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/automoto/blogs/3726413.html" target="_blank">https://www.sports.ru/automoto/blogs/3726413.html</a></td><td class="tagcell">vovkaast2</td></tr><tr><td class="tagcell">«He crashed me...» Глава 6</td><td><div class="barcell"><span class="barvalue">13</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:46.4%; background-color:#6F6C4B;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/automoto/blogs/3716644.html" target="_blank">https://www.sports.ru/automoto/blogs/3716644.html</a></td><td class="tagcell">Goodwill</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале basketball</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">«Космическому джему» 30 лет. Эту киноавантюру теперь изучают в институтах</td><td><div class="barcell"><span class="barvalue">121</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/basketball/blogs/3734294.html" target="_blank">https://www.sports.ru/basketball/blogs/3734294.html</a></td><td class="tagcell">Антон Шатров</td></tr><tr><td class="tagcell">«Нью-Йорк» передумал и заплатил $220 млн Таунсу. Почему сейчас?</td><td><div class="barcell"><span class="barvalue">117</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:96.7%; background-color:#D7D6CB;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/basketball/blogs/3728951.html" target="_blank">https://www.sports.ru/basketball/blogs/3728951.html</a></td><td class="tagcell">Алексей Серяков</td></tr><tr><td class="tagcell">Обмен Дэвиса в «Голден Стэйт» – в 8 карточках</td><td><div class="barcell"><span class="barvalue">93</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:76.9%; background-color:#B4AAB0;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/basketball/blogs/3738357.html" target="_blank">https://www.sports.ru/basketball/blogs/3738357.html</a></td><td class="tagcell">Роман Сприкут</td></tr><tr><td class="tagcell">Гонка за MVP НБА: Вембаньяма отрывается, а конкуренты у него вообще есть?</td><td><div class="barcell"><span class="barvalue">86</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:71.1%; background-color:#A99DA8;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/basketball/blogs/3726503.html" target="_blank">https://www.sports.ru/basketball/blogs/3726503.html</a></td><td class="tagcell">Алексей Серяков</td></tr><tr><td class="tagcell">Она вернула «Энергию» в элиту и забила первые очки там. Памяти Елизаветы Курушиной.</td><td><div class="barcell"><span class="barvalue">66</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:54.5%; background-color:#8C7992;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/basketball/blogs/3733788.html" target="_blank">https://www.sports.ru/basketball/blogs/3733788.html</a></td><td class="tagcell">Владислав Плaксин</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале figure-skating</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Татьяна Тарасова научила нас смотреть фигурное катание</td><td><div class="barcell"><span class="barvalue">310</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#2A0048;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3731447.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3731447.html</a></td><td class="tagcell">Полина Крутихина</td></tr><tr><td class="tagcell">Умерла Татьяна Тарасова – легенда фигурного катания</td><td><div class="barcell"><span class="barvalue">255</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:82.3%; background-color:#4A2760;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3731220.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3731220.html</a></td><td class="tagcell">Антон Пилясов</td></tr><tr><td class="tagcell">Памяти Татьяны Тарасовой. Фотоочерк о победах, учениках и соперниках</td><td><div class="barcell"><span class="barvalue">187</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:60.3%; background-color:#71587E;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3731719.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3731719.html</a></td><td class="tagcell">Павел Копачев</td></tr><tr><td class="tagcell">«Люблю Россию и фигурку – что меня удержит?» Немецкая журналистка 33 года не пропускает ЧР – мы поговорили</td><td><div class="barcell"><span class="barvalue">175</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:56.5%; background-color:#786083;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3733976.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3733976.html</a></td><td class="tagcell">Владимир Иванов</td></tr><tr><td class="tagcell">Скандал с тигром на «Ледниковом»: Загитова засветила его на съемках, но номер не получился</td><td><div class="barcell"><span class="barvalue">107</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:34.5%; background-color:#9F91A0;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3726274.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3726274.html</a></td><td class="tagcell">Мария Селенкова</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале tennis</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Эффект Джоковича: «явка с повинной» вчерашних скептиков</td><td><div class="barcell"><span class="barvalue">54</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/tennis/blogs/3727196.html" target="_blank">https://www.sports.ru/tennis/blogs/3727196.html</a></td><td class="tagcell">Инна Дробот</td></tr><tr><td class="tagcell">Вы выбрали Мирру лучшей спортсменкой мира. А что мир о ней думает?</td><td><div class="barcell"><span class="barvalue">54</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/tennis/blogs/3733427.html" target="_blank">https://www.sports.ru/tennis/blogs/3733427.html</a></td><td class="tagcell">Маша Шамайская</td></tr><tr><td class="tagcell">Главные теннисные собаки</td><td><div class="barcell"><span class="barvalue">47</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:87.0%; background-color:#ABA99E;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/tennis/blogs/3722869.html" target="_blank">https://www.sports.ru/tennis/blogs/3722869.html</a></td><td class="tagcell">Алёна Майорова</td></tr><tr><td class="tagcell">Вторая мама Мирры Андреевой</td><td><div class="barcell"><span class="barvalue">40</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:74.1%; background-color:#939289;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/tennis/blogs/3733436.html" target="_blank">https://www.sports.ru/tennis/blogs/3733436.html</a></td><td class="tagcell">Алёна Майорова</td></tr><tr><td class="tagcell">Марат Мака Салбиев – теннисист из Владикавказа, проложивший себе путь в большой спорт</td><td><div class="barcell"><span class="barvalue">29</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:53.7%; background-color:#6E6D67;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/tennis/blogs/3724536.html" target="_blank">https://www.sports.ru/tennis/blogs/3724536.html</a></td><td class="tagcell">Федерация тенниса России</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале betting</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">2</td><td><div class="barcell"><span class="barvalue">14</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#2D3F54;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/betting/blogs/3738166.html" target="_blank">https://www.sports.ru/betting/blogs/3738166.html</a></td><td class="tagcell">Nepal</td></tr><tr><td class="tagcell">«Достигли предельных 100 млн рублей – остановились». Интервью вице-президента «Лиги Ставок» Ратмира Ронами</td><td><div class="barcell"><span class="barvalue">9</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:64.3%; background-color:#467164;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/betting/blogs/3733529.html" target="_blank">https://www.sports.ru/betting/blogs/3733529.html</a></td><td class="tagcell">Ставки на Спортсе</td></tr><tr><td class="tagcell">С Новым годом!</td><td><div class="barcell"><span class="barvalue">7</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:50.0%; background-color:#50866A;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/betting/blogs/3738448.html" target="_blank">https://www.sports.ru/betting/blogs/3738448.html</a></td><td class="tagcell">БЕТСИТИ</td></tr><tr><td class="tagcell">8</td><td><div class="barcell"><span class="barvalue">6</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:42.9%; background-color:#55906D;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/betting/blogs/3726731.html" target="_blank">https://www.sports.ru/betting/blogs/3726731.html</a></td><td class="tagcell">Nepal</td></tr><tr><td class="tagcell">4</td><td><div class="barcell"><span class="barvalue">6</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:42.9%; background-color:#55906D;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/betting/blogs/3733375.html" target="_blank">https://www.sports.ru/betting/blogs/3733375.html</a></td><td class="tagcell">Nepal</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале others</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Свежие поручения Путина: сократить траты на профспорт, улучшить судейство и провести водный ЧМ</td><td><div class="barcell"><span class="barvalue">257</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/others/blogs/3727738.html" target="_blank">https://www.sports.ru/others/blogs/3727738.html</a></td><td class="tagcell">Антон Пилясов</td></tr><tr><td class="tagcell">Аниса перенесла 30 операций к 17 годам. Коляска для парафехтования – ее шанс на будущее</td><td><div class="barcell"><span class="barvalue">117</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:45.5%; background-color:#80A9D5;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/others/blogs/3726225.html" target="_blank">https://www.sports.ru/others/blogs/3726225.html</a></td><td class="tagcell">Любовь Курчавова</td></tr><tr><td class="tagcell">Третьяк сыграл в финале года «Что? Где? Когда?» с хоккейным вопросом. Чуть не слил ответ!</td><td><div class="barcell"><span class="barvalue">62</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:24.1%; background-color:#A9C8E5;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/others/blogs/3729774.html" target="_blank">https://www.sports.ru/others/blogs/3729774.html</a></td><td class="tagcell">Николай Живоглядов</td></tr><tr><td class="tagcell">Лакросс в России: итоги 2026 года</td><td><div class="barcell"><span class="barvalue">15</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:5.8%; background-color:#CBE2F4;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/others/blogs/3738421.html" target="_blank">https://www.sports.ru/others/blogs/3738421.html</a></td><td class="tagcell">alex_b</td></tr><tr><td class="tagcell">Ребёнок-инвалид. Наказание или испытание и вера?</td><td><div class="barcell"><span class="barvalue">13</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:5.1%; background-color:#CCE3F4;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/others/blogs/3729003.html" target="_blank">https://www.sports.ru/others/blogs/3729003.html</a></td><td class="tagcell">SarcasticMr</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале skiing</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Что творится на «Розе Хутор»? Разборки с инструкторами и пустующие отели</td><td><div class="barcell"><span class="barvalue">147</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#A60321;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/skiing/blogs/3735413.html" target="_blank">https://www.sports.ru/skiing/blogs/3735413.html</a></td><td class="tagcell">Наталья Марьянчик</td></tr><tr><td class="tagcell">Наши лыжники впервые за 5 лет едут «Тур де Ски» командой: в составе чемпионка и супергорнячка</td><td><div class="barcell"><span class="barvalue">13</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:8.8%; background-color:#D4976F;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/skiing/blogs/3738213.html" target="_blank">https://www.sports.ru/skiing/blogs/3738213.html</a></td><td class="tagcell">Антон Пилясов</td></tr><tr><td class="tagcell">Кубок чемпионов по лыжным видам спорта 2026: расписание и результаты 28 – 29 декабря</td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:2.7%; background-color:#D8A175;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/skiing/blogs/3731252.html" target="_blank">https://www.sports.ru/skiing/blogs/3731252.html</a></td><td class="tagcell">Денис Быстров</td></tr><tr><td class="tagcell">Тур де Ски 2027: кто выступит, где смотреть и как пройдет многодневка</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:2.0%; background-color:#D8A275;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/skiing/blogs/3733790.html" target="_blank">https://www.sports.ru/skiing/blogs/3733790.html</a></td><td class="tagcell">Денис Быстров</td></tr><tr><td class="tagcell">Тур де Ски 2027: расписание и результаты гонок 1 – 10 января</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:2.0%; background-color:#D8A275;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/skiing/blogs/3733792.html" target="_blank">https://www.sports.ru/skiing/blogs/3733792.html</a></td><td class="tagcell">Денис Быстров</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале amfootball</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Неделя 16 НФЛ. Обзор: неделя, на которую некоторые команды забыли явиться</td><td><div class="barcell"><span class="barvalue">17</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#383621;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/amfootball/blogs/3728928.html" target="_blank">https://www.sports.ru/amfootball/blogs/3728928.html</a></td><td class="tagcell">Глеб_Игнатьев</td></tr><tr><td class="tagcell">Матчи НФЛ на Рождество. Превью</td><td><div class="barcell"><span class="barvalue">16</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:94.1%; background-color:#3E3C26;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/amfootball/blogs/3723118.html" target="_blank">https://www.sports.ru/amfootball/blogs/3723118.html</a></td><td class="tagcell">Глеб_Игнатьев</td></tr><tr><td class="tagcell">Лучшие игроки 2026. Week 15</td><td><div class="barcell"><span class="barvalue">14</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:82.4%; background-color:#4A482F;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/amfootball/blogs/3724720.html" target="_blank">https://www.sports.ru/amfootball/blogs/3724720.html</a></td><td class="tagcell">tagoff@net.ru</td></tr><tr><td class="tagcell">Когда гордость ещё имела значение</td><td><div class="barcell"><span class="barvalue">12</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:70.6%; background-color:#565338;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/amfootball/blogs/3715467.html" target="_blank">https://www.sports.ru/amfootball/blogs/3715467.html</a></td><td class="tagcell">Goodwill</td></tr><tr><td class="tagcell">Четвертьфиналы НСАА. Превью</td><td><div class="barcell"><span class="barvalue">12</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:70.6%; background-color:#565338;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/amfootball/blogs/3730736.html" target="_blank">https://www.sports.ru/amfootball/blogs/3730736.html</a></td><td class="tagcell">Глеб_Игнатьев</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале futsal</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Тренер вратарей Владимир Вадик о воспитанниках и «Сибиряке»</td><td><div class="barcell"><span class="barvalue">19</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/futsal/blogs/3733524.html" target="_blank">https://www.sports.ru/futsal/blogs/3733524.html</a></td><td class="tagcell">Laktionov09</td></tr><tr><td class="tagcell">Событие года для петербургского спорта</td><td><div class="barcell"><span class="barvalue">16</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:84.2%; background-color:#C1BABA;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/futsal/blogs/3728075.html" target="_blank">https://www.sports.ru/futsal/blogs/3728075.html</a></td><td class="tagcell">Александр Федюшкин</td></tr><tr><td class="tagcell">История клуба МФК ЦСКА. Глава 1</td><td><div class="barcell"><span class="barvalue">11</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:57.9%; background-color:#928096;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/futsal/blogs/3726291.html" target="_blank">https://www.sports.ru/futsal/blogs/3726291.html</a></td><td class="tagcell">МФК ЦСКА</td></tr><tr><td class="tagcell">История клуба МФК ЦСКА. Глава 2</td><td><div class="barcell"><span class="barvalue">11</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:57.9%; background-color:#928096;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/futsal/blogs/3726334.html" target="_blank">https://www.sports.ru/futsal/blogs/3726334.html</a></td><td class="tagcell">МФК ЦСКА</td></tr><tr><td class="tagcell">КПРФ vs Кристалл / Последняя игра 2026 года</td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:21.1%; background-color:#502F64;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/futsal/blogs/3738162.html" target="_blank">https://www.sports.ru/futsal/blogs/3738162.html</a></td><td class="tagcell">Виталий Лещенко_1117266404</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале biathlon</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Самые длинные серии гонок без личного подиума в биатлоне – у рекордсмена 293!</td><td><div class="barcell"><span class="barvalue">60</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#2A0048;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/biathlon/blogs/3730040.html" target="_blank">https://www.sports.ru/biathlon/blogs/3730040.html</a></td><td class="tagcell">Артём Дмитров</td></tr><tr><td class="tagcell">Как Новый год с биатлоном встретишь, так его с ним и проведёшь</td><td><div class="barcell"><span class="barvalue">25</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:41.7%; background-color:#928197;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/biathlon/blogs/3738174.html" target="_blank">https://www.sports.ru/biathlon/blogs/3738174.html</a></td><td class="tagcell">Okko Sport</td></tr><tr><td class="tagcell">Рождественская гонка по биатлону 2026: расписание и результаты 30 декабря</td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:6.7%; background-color:#D1CEC6;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/biathlon/blogs/3733805.html" target="_blank">https://www.sports.ru/biathlon/blogs/3733805.html</a></td><td class="tagcell">Денис Быстров</td></tr><tr><td class="tagcell">CAS отклонил иск России по биатлону: почему суд не стал разбирать отстранение IBU?</td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:6.7%; background-color:#D1CEC6;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/biathlon/blogs/3738256.html" target="_blank">https://www.sports.ru/biathlon/blogs/3738256.html</a></td><td class="tagcell">Мой Юрист</td></tr><tr><td class="tagcell">Рождественская гонка по биатлону 30 декабря 2026: кто выступит и где смотреть</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:5.0%; background-color:#D4D2C8;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/biathlon/blogs/3733795.html" target="_blank">https://www.sports.ru/biathlon/blogs/3733795.html</a></td><td class="tagcell">Денис Быстров</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале martialarts</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">С наступающим Новым годом от клуба кендо «Хебикан»!</td><td><div class="barcell"><span class="barvalue">8</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/martialarts/blogs/3735910.html" target="_blank">https://www.sports.ru/martialarts/blogs/3735910.html</a></td><td class="tagcell">Клуб кендо Хебикан</td></tr><tr><td class="tagcell">БРИЛЛИАНТ ИЗ ОРЛА</td><td><div class="barcell"><span class="barvalue">8</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/martialarts/blogs/3738218.html" target="_blank">https://www.sports.ru/martialarts/blogs/3738218.html</a></td><td class="tagcell">Наталья Семиглядова</td></tr><tr><td class="tagcell">Календарь Федерации дзюдо России на 2027 год</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:37.5%; background-color:#51504C;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/martialarts/blogs/3726500.html" target="_blank">https://www.sports.ru/martialarts/blogs/3726500.html</a></td><td class="tagcell">Денис Быстров</td></tr><tr><td class="tagcell">Календарь соревнований по карате WKF в России на 2027 год</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:37.5%; background-color:#51504C;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/martialarts/blogs/3730137.html" target="_blank">https://www.sports.ru/martialarts/blogs/3730137.html</a></td><td class="tagcell">Денис Быстров</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале health</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Всероссийская федерация школьного спорта подвела итоги 2026 года</td><td><div class="barcell"><span class="barvalue">11</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#2D3F54;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/health/blogs/3726339.html" target="_blank">https://www.sports.ru/health/blogs/3726339.html</a></td><td class="tagcell">Елена Мясникова</td></tr><tr><td class="tagcell">ТОП-10 лучших наушников для длинных пробежек. Рейтинг по автономности без подзарядки в кейсе</td><td><div class="barcell"><span class="barvalue">5</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:45.5%; background-color:#538C6C;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/health/blogs/3729007.html" target="_blank">https://www.sports.ru/health/blogs/3729007.html</a></td><td class="tagcell">Марианна Архангельская</td></tr><tr><td class="tagcell">Календарь соревнований ФББР по бодибилдингу и фитнесу на 2027 год</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:27.3%; background-color:#60A674;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/health/blogs/3726490.html" target="_blank">https://www.sports.ru/health/blogs/3726490.html</a></td><td class="tagcell">Денис Быстров</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале rugby</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">«Российскому регби я бы подарил чемпионат из 14-16 команд». Новогодний монолог Владимира Подрезова</td><td><div class="barcell"><span class="barvalue">26</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/rugby/blogs/3736776.html" target="_blank">https://www.sports.ru/rugby/blogs/3736776.html</a></td><td class="tagcell">Подрезов Владимир</td></tr><tr><td class="tagcell">Маэстро Урдапиллета. Рекорд, который будет сложно превзойти</td><td><div class="barcell"><span class="barvalue">16</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:61.5%; background-color:#6293C9;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/rugby/blogs/3543035.html" target="_blank">https://www.sports.ru/rugby/blogs/3543035.html</a></td><td class="tagcell">Hellraiser_T</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале cycle-racing</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Календарь UCI WorldTour на 2027 год: все мужские и женские велогонки</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#A60321;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/cycle-racing/blogs/3726492.html" target="_blank">https://www.sports.ru/cycle-racing/blogs/3726492.html</a></td><td class="tagcell">Денис Быстров</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале poker</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Тони Джи и Фил Хельмут заключили пари на $100 000 из-за акций Nvidia</td><td><div class="barcell"><span class="barvalue">6</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#383621;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/poker/blogs/3728754.html" target="_blank">https://www.sports.ru/poker/blogs/3728754.html</a></td><td class="tagcell">VovaPetrovich765123</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале baseball</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Расписание MLB на 2027 год: регулярный сезон и Матч звезд</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/baseball/blogs/3726435.html" target="_blank">https://www.sports.ru/baseball/blogs/3726435.html</a></td><td class="tagcell">Денис Быстров</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале chess</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Рон — конь, Гермиона — ладья, а Гарри Поттер — слоняра! Как прошла лучшая шахматная партия в Хогвартсе? Полный разбор</td><td><div class="barcell"><span class="barvalue">141</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#2A0048;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/chess/blogs/3724514.html" target="_blank">https://www.sports.ru/chess/blogs/3724514.html</a></td><td class="tagcell">Yegor A</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале ping-pong</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Расписание турниров по настольному теннису на 2027 год</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/ping-pong/blogs/3730140.html" target="_blank">https://www.sports.ru/ping-pong/blogs/3730140.html</a></td><td class="tagcell">Денис Быстров</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале badminton</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Календарь бадминтона на 2027 год: международный тур и российские турниры</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#2D3F54;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/badminton/blogs/3730143.html" target="_blank">https://www.sports.ru/badminton/blogs/3730143.html</a></td><td class="tagcell">Денис Быстров</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале athletics</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Как одеться на зимнюю пробежку и не перегреться: три слоя вместо одной тёплой куртки</td><td><div class="barcell"><span class="barvalue">7</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/athletics/blogs/3726228.html" target="_blank">https://www.sports.ru/athletics/blogs/3726228.html</a></td><td class="tagcell">CROSSMAX</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале skating</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Календарь конькобежного спорта и шорт-трека на сезон 2026/27</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#A60321;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/skating/blogs/3730044.html" target="_blank">https://www.sports.ru/skating/blogs/3730044.html</a></td><td class="tagcell">Денис Быстров</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале wrestling</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Федерация джиу-джитсу Московской области подтвердила лидерство в ЦФО</td><td><div class="barcell"><span class="barvalue">4</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#383621;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/wrestling/blogs/3733540.html" target="_blank">https://www.sports.ru/wrestling/blogs/3733540.html</a></td><td class="tagcell">Дарья Лебедева</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале aquatics</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Больше трети года я прожил в командировках для Спортса’‘. Вот советы, как путешествовать легко</td><td><div class="barcell"><span class="barvalue">115</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#DDDDCF;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/aquatics/blogs/3734279.html" target="_blank">https://www.sports.ru/aquatics/blogs/3734279.html</a></td><td class="tagcell">Владимир Иванов</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале heavyathletics</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Календарь соревнований НАП по пауэрлифтингу в России на 2027 год</td><td><div class="barcell"><span class="barvalue">3</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#2A0048;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/heavyathletics/blogs/3726542.html" target="_blank">https://www.sports.ru/heavyathletics/blogs/3726542.html</a></td><td class="tagcell">Денис Быстров</td></tr></tbody>
+</table>
+
+
+<br>
+<h2>Топ-5 статей на канале gymnastics</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">«Клуб гимнастики Ангелины Мельниковой» начал получать бюджетное финансирование</td><td><div class="barcell"><span class="barvalue">7</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#C2C0B4;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/gymnastics/blogs/3738152.html" target="_blank">https://www.sports.ru/gymnastics/blogs/3738152.html</a></td><td class="tagcell">Владимир Даньшин_1117172565</td></tr></tbody>
+</table>
+
+
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>Топ-5 статей на канале others</h2>
+<table class="web-table">
+  <thead><tr><th>title</th><th>votes_total</th><th>article_url</th><th>authors_name</th></tr></thead>
+  <tbody><tr><td class="tagcell">Свежие поручения Путина: сократить траты на профспорт, улучшить судейство и провести водный ЧМ</td><td><div class="barcell"><span class="barvalue">257</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/others/blogs/3727738.html" target="_blank">https://www.sports.ru/others/blogs/3727738.html</a></td><td class="tagcell">Антон Пилясов</td></tr><tr><td class="tagcell">Аниса перенесла 30 операций к 17 годам. Коляска для парафехтования – ее шанс на будущее</td><td><div class="barcell"><span class="barvalue">117</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:45.5%; background-color:#80A9D5;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/others/blogs/3726225.html" target="_blank">https://www.sports.ru/others/blogs/3726225.html</a></td><td class="tagcell">Любовь Курчавова</td></tr><tr><td class="tagcell">Третьяк сыграл в финале года «Что? Где? Когда?» с хоккейным вопросом. Чуть не слил ответ!</td><td><div class="barcell"><span class="barvalue">62</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:24.1%; background-color:#A9C8E5;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/others/blogs/3729774.html" target="_blank">https://www.sports.ru/others/blogs/3729774.html</a></td><td class="tagcell">Николай Живоглядов</td></tr><tr><td class="tagcell">Лакросс в России: итоги 2026 года</td><td><div class="barcell"><span class="barvalue">15</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:5.8%; background-color:#CBE2F4;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/others/blogs/3738421.html" target="_blank">https://www.sports.ru/others/blogs/3738421.html</a></td><td class="tagcell">alex_b</td></tr><tr><td class="tagcell">Ребёнок-инвалид. Наказание или испытание и вера?</td><td><div class="barcell"><span class="barvalue">13</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:5.1%; background-color:#CCE3F4;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/others/blogs/3729003.html" target="_blank">https://www.sports.ru/others/blogs/3729003.html</a></td><td class="tagcell">SarcasticMr</td></tr></tbody>
+</table>
+
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>Топ авторов по макс. лайку за период 2026.12.24-2026.12.30</h2>
+<table class="web-table">
+  <thead><tr><th>likes</th><th>authors_name</th><th>total_votes</th><th>article_url</th><th>channel_name</th></tr></thead>
+  <tbody><tr><td><div class="barcell"><span class="barvalue">304</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#2D3F54;"></div></div></div></td><td class="tagcell">Полина Крутихина</td><td><div class="barcell"><span class="barvalue">310</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:44.7%; background-color:#548D6C;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3731447.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3731447.html</a></td><td class="tagcell">figure-skating</td></tr><tr><td><div class="barcell"><span class="barvalue">269</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:88.5%; background-color:#354F59;"></div></div></div></td><td class="tagcell">Азатхан Чекабаев, Дмитрий Письменский</td><td><div class="barcell"><span class="barvalue">297</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:42.8%; background-color:#55906D;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3732965.html" target="_blank">https://www.sports.ru/football/blogs/3732965.html</a></td><td class="tagcell">football</td></tr><tr><td><div class="barcell"><span class="barvalue">249</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:81.9%; background-color:#3A595C;"></div></div></div></td><td class="tagcell">Игорь Акинфеeв</td><td><div class="barcell"><span class="barvalue">258</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:37.2%; background-color:#599870;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3727638.html" target="_blank">https://www.sports.ru/football/blogs/3727638.html</a></td><td class="tagcell">football</td></tr><tr><td><div class="barcell"><span class="barvalue">247</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:81.2%; background-color:#3A595C;"></div></div></div></td><td class="tagcell">Антон Пилясов</td><td><div class="barcell"><span class="barvalue">255</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:36.7%; background-color:#599870;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/figure-skating/blogs/3731220.html" target="_blank">https://www.sports.ru/figure-skating/blogs/3731220.html</a></td><td class="tagcell">figure-skating</td></tr><tr><td><div class="barcell"><span class="barvalue">240</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:78.9%; background-color:#3C5D5D;"></div></div></div></td><td class="tagcell">Иван Павлов</td><td><div class="barcell"><span class="barvalue">244</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:35.2%; background-color:#5A9A71;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/hockey/blogs/3724511.html" target="_blank">https://www.sports.ru/hockey/blogs/3724511.html</a></td><td class="tagcell">hockey</td></tr><tr><td><div class="barcell"><span class="barvalue">235</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:77.3%; background-color:#3D5F5E;"></div></div></div></td><td class="tagcell">Алексей Смертин</td><td><div class="barcell"><span class="barvalue">239</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:34.4%; background-color:#5B9B71;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3728626.html" target="_blank">https://www.sports.ru/football/blogs/3728626.html</a></td><td class="tagcell">football</td></tr><tr><td><div class="barcell"><span class="barvalue">213</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:70.1%; background-color:#426961;"></div></div></div></td><td class="tagcell">Вадим Кораблев</td><td><div class="barcell"><span class="barvalue">694</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#2D3F54;"></div></div></div></td><td class="tagcell"><a href="https://www.sports.ru/football/blogs/3728628.html" target="_blank">https://www.sports.ru/football/blogs/3728628.html</a></td><td class="tagcell">football</td></tr></tbody>
+</table>
+
+
+</body>
+</html>

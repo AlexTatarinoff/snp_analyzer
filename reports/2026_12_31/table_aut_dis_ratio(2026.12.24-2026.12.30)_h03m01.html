@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Аналитические данные</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+  body {
+    font-family: 'Roboto Condensed', sans-serif, system-ui, -apple-system, 'Segoe UI', Arial;
+    background: #fafafa;
+    padding: 20px;
+  }
+  table.web-table {
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .web-table th {
+    background-color: #f4f6f8;
+    border: 1px solid #dee2e6;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 20px;
+  }
+  .web-table td {
+    border: 1px solid #dee2e6;
+    padding: 6px 14px;
+    font-size: 14px;
+    vertical-align: middle;
+  }
+  .web-table tr:hover td { background-color: #f1f3f5; }
+  .tagcell {
+    white-space: nowrap;
+    font-family1: 'Consolas', 'Menlo', monospace;
+    font-size: 13px;
+  }
+  .barcell { display: flex; align-items: center; gap: 10px; }
+  .barvalue {
+    min-width: 52px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: #333;
+    font-size: 14px;
+  }
+  .nanvalue {
+  color: #b0b0b0;
+  font-style: italic;
+  font-size: 13px;
+}
+  .bartrack {
+    height: 16px;
+    background-color: #edf2f7;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .barfill { height: 100%; border-radius: 4px; }
+  .tagcell a { color: #4fa3de; text-decoration: none; font-weight: 600; }
+  .tagcell a:hover { text-decoration: underline; }
+
+  .undertext {
+    margin-top: 30px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.4
+}
+
+</style>
+</head>
+<body>
+<h2>ТОП-10 авторов по доле дизлайков за 2026.12.24-2026.12.30</h2>
+<table class="web-table">
+  <thead><tr><th>authors_id</th><th>author_name</th><th>dislikes_ratio</th><th>percent_above_average</th></tr></thead>
+  <tbody><tr><td class="tagcell">152439453</td><td class="tagcell">Мария Селенкова</td><td><div class="barcell"><span class="barvalue">0,56</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td><td><div class="barcell"><span class="barvalue">424</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:100.0%; background-color:#1A5CAB;"></div></div></div></td></tr><tr><td class="tagcell">147726438</td><td class="tagcell">Вадим Высоцкий</td><td><div class="barcell"><span class="barvalue">0,55</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:98.4%; background-color:#1D5EAC;"></div></div></div></td><td><div class="barcell"><span class="barvalue">416</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:98.1%; background-color:#1E5FAC;"></div></div></div></td></tr><tr><td class="tagcell">1113400489</td><td class="tagcell">Спорт для семьи</td><td><div class="barcell"><span class="barvalue">0,50</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:89.1%; background-color:#2F6CB3;"></div></div></div></td><td><div class="barcell"><span class="barvalue">367</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:86.6%; background-color:#336FB5;"></div></div></div></td></tr><tr><td class="tagcell">1075136380</td><td class="tagcell">Артем Сериков</td><td><div class="barcell"><span class="barvalue">0,46</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:81.5%; background-color:#3D76B9;"></div></div></div></td><td><div class="barcell"><span class="barvalue">327</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:77.1%; background-color:#457CBD;"></div></div></div></td></tr><tr><td class="tagcell">120113947</td><td class="tagcell">Антон Пилясов</td><td><div class="barcell"><span class="barvalue">0,44</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:78.5%; background-color:#427BBC;"></div></div></div></td><td><div class="barcell"><span class="barvalue">311</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:73.3%; background-color:#4C82C0;"></div></div></div></td></tr><tr><td class="tagcell">1117382656</td><td class="tagcell">Павел Мельников</td><td><div class="barcell"><span class="barvalue">0,40</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:70.5%; background-color:#5186C2;"></div></div></div></td><td><div class="barcell"><span class="barvalue">269</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:63.4%; background-color:#5F90C7;"></div></div></div></td></tr><tr><td class="tagcell">55934805</td><td class="tagcell">Спортс</td><td><div class="barcell"><span class="barvalue">0,33</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:58.5%; background-color:#6897CB;"></div></div></div></td><td><div class="barcell"><span class="barvalue">207</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:48.8%; background-color:#7AA5D2;"></div></div></div></td></tr><tr><td class="tagcell">1116424066</td><td class="tagcell">Мaксим Ивaнoв</td><td><div class="barcell"><span class="barvalue">0,27</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:48.3%; background-color:#7BA5D3;"></div></div></div></td><td><div class="barcell"><span class="barvalue">153</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:36.1%; background-color:#92B7DC;"></div></div></div></td></tr><tr><td class="tagcell">1095648267</td><td class="tagcell">Игорь Сергеев</td><td><div class="barcell"><span class="barvalue">0,26</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:46.7%; background-color:#7EA8D4;"></div></div></div></td><td><div class="barcell"><span class="barvalue">145</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:34.2%; background-color:#96B9DE;"></div></div></div></td></tr><tr><td class="tagcell">1117398030</td><td class="tagcell">FlutsBerger</td><td><div class="barcell"><span class="barvalue">0,26</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:45.6%; background-color:#80A9D5;"></div></div></div></td><td><div class="barcell"><span class="barvalue">139</span><div class="bartrack" style="width:170px;"><div class="barfill" style="width:32.8%; background-color:#98BBDF;"></div></div></div></td></tr></tbody>
+</table>
+<br>
+<img src="chart_aut_dis_ratio(2026.12.24-2026.12.30)_h03m01.png" width="55%" height="55%">
+
+<div class='undertext'>Показатели:<br>
+<b>dislikes_ratio</b> - доля дизлайков; например, 0.7 - 7 из 10 голосов в текстах автора - дизлайки<br>
+<b>percent_above_average</b> - на сколько % показатель превышает сред. долю дизлайков; например, на 200% - это больше в 3 раза<br>
+<br>Выборка:<br>люди, написавшие за указанный период столько же (или больше) статей, сколько 95% авторов, но не меньше одной. Учитываются статьи, получившие больше медианного значения голосов.
+    </div>
+
+</body>
+</html>
